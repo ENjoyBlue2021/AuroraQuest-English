@@ -1,0 +1,454 @@
+{
+  "addr_tl_store": 56663,
+  "addr_d1_new": 29582,
+  "addr_d1_entry": 29626,
+  "addr_d2_entry": 29638,
+  "addr_tl_note_id": 29809,
+  "notes": {
+    "1": {
+      "id": "BTL_0004",
+      "speaker": "",
+      "tl_note": "Pun on 'shirake' (spoiling the mood/killjoy) and 'kemushi' (caterpillar)."
+    },
+    "2": {
+      "id": "BTL_0005",
+      "speaker": "",
+      "tl_note": "Portmanteau of 'Slime' (Dragon Quest's iconic monster) and 'inu' (dog)."
+    },
+    "3": {
+      "id": "BTL_0008",
+      "speaker": "",
+      "tl_note": "Pun on 'namakemono' (sloth/lazybones) and 'wani' (alligator/crocodile)."
+    },
+    "4": {
+      "id": "BTL_0010",
+      "speaker": "",
+      "tl_note": "Parody of the Japanese folktale 'Shitakiri Suzume' (The Tongue-Cut Sparrow), changing 'shitakiri' to 'kitakiri' (came once and never left)."
+    },
+    "5": {
+      "id": "BTL_0022",
+      "speaker": "",
+      "tl_note": "Combines the comical traditional Japanese Hyottoko mask with '1-gou' (#1), a nod to classic tokusatsu/mecha heroes like Kamen Rider #1."
+    },
+    "6": {
+      "id": "BTL_0023",
+      "speaker": "",
+      "tl_note": "Parody of the famous Edo-period fishmonger folk hero Isshin Tasuke, swapping 'Isshin' for 'nishin' (herring)."
+    },
+    "7": {
+      "id": "BTL_0024",
+      "speaker": "",
+      "tl_note": "Reference to comedian Shimura Ken's famous 'Baka-tonosama' (Idiot Lord) character."
+    },
+    "8": {
+      "id": "BTL_0032",
+      "speaker": "",
+      "tl_note": "Portmanteau of 'nostalgia' and 'jijii' (old man/geezer)."
+    },
+    "9": {
+      "id": "BTL_0033",
+      "speaker": "",
+      "tl_note": "Parody of Ultraman's iconic battle cry 'Shuwatch!' / 'Shuwah!'."
+    },
+    "10": {
+      "id": "BTL_0034",
+      "speaker": "",
+      "tl_note": "Parody of the classic 1963 cyborg anime/manga hero '8 Man' (Eitoman) combined with 'himan' (obesity)."
+    },
+    "11": {
+      "id": "BTL_0035",
+      "speaker": "",
+      "tl_note": "Source string in the ROM extraction appears garbled/corrupted."
+    },
+    "12": {
+      "id": "BTL_0039",
+      "speaker": "",
+      "tl_note": "Source string in the ROM extraction appears garbled/corrupted."
+    },
+    "13": {
+      "id": "BTL_0040",
+      "speaker": "",
+      "tl_note": "Portmanteau of 'kawaii' (cute) and 'inu' (dog)."
+    },
+    "14": {
+      "id": "BTL_0042",
+      "speaker": "",
+      "tl_note": "Parody of Dragon Quest's 'Hagure Metal' (Metal Babble / Liquid Metal Slime) combined with 'inu' (dog)."
+    },
+    "15": {
+      "id": "BTL_0044",
+      "speaker": "",
+      "tl_note": "Parody of Dragon Quest's 'Hoimi Slime' (Healslime) combined with 'inu' (dog)."
+    },
+    "16": {
+      "id": "BTL_0050",
+      "speaker": "",
+      "tl_note": "Source string in the ROM extraction appears garbled/corrupted."
+    },
+    "17": {
+      "id": "BTL_0056",
+      "speaker": "",
+      "tl_note": "Parody of 'Gojira' (Godzilla), replacing 'Go-' with 'kochi-' ('this way')."
+    },
+    "18": {
+      "id": "BTL_0058",
+      "speaker": "",
+      "tl_note": "Parody of the kaiju 'Red King' from the Ultraman series."
+    },
+    "19": {
+      "id": "BTL_0060",
+      "speaker": "",
+      "tl_note": "Direct reference to Masuo Fuguta from the classic anime/manga 'Sazae-san'."
+    },
+    "20": {
+      "id": "BTL_0061",
+      "speaker": "",
+      "tl_note": "Parody of Ultra Seven (Ultraseven) sporting a mohawk."
+    },
+    "21": {
+      "id": "BTL_0069",
+      "speaker": "",
+      "tl_note": "Wordplay combining \"monosugoi\" (tremendous) and \"koi\" (carp)."
+    },
+    "22": {
+      "id": "BTL_0081",
+      "speaker": "",
+      "tl_note": "Parody of the 1973 frog anime \"Kerokko Demetan,\" turned into an alien (-seijin)."
+    },
+    "23": {
+      "id": "BTL_0084",
+      "speaker": "",
+      "tl_note": "Pun on \"Daimajin\" (Great Demon God) and \"himajin\" (idle person/slacker)."
+    },
+    "24": {
+      "id": "BTL_0086",
+      "speaker": "",
+      "tl_note": "Pairs with Kochira (\"here\") as \"there,\" parodying Gojira (Godzilla)."
+    },
+    "25": {
+      "id": "BTL_0088",
+      "speaker": "",
+      "tl_note": "Parody of Dragon Quest's Dragon Slime, swapping \"-mu\" for \"-nu\" (from \"inu,\" dog)."
+    },
+    "26": {
+      "id": "BTL_0094",
+      "speaker": "",
+      "tl_note": "Parody of classic yokai like Hitotsume-kozou (One-Eyed Kid) and Mitsume-kozou (Three-Eyed Kid)."
+    },
+    "27": {
+      "id": "BTL_0095",
+      "speaker": "",
+      "tl_note": "Combines \"geba\" (from German \"Gewalt,\" slang for radical student protest) with \"nyudo\" (a bald monk yokai)."
+    },
+    "28": {
+      "id": "BTL_0096",
+      "speaker": "",
+      "tl_note": "A classic Japanese yokai that resembles a crying baby with an old man's face and turns heavy as stone when picked up."
+    },
+    "29": {
+      "id": "BTL_0100",
+      "speaker": "",
+      "tl_note": "Kaiju-style name derived from \"tako\" (octopus)."
+    },
+    "30": {
+      "id": "BTL_0101",
+      "speaker": "",
+      "tl_note": "Parody of the giant turtle kaiju Gamera."
+    },
+    "31": {
+      "id": "BTL_0102",
+      "speaker": "",
+      "tl_note": "Parody of Dragon Quest's Healslime (Behoimi Slime)."
+    },
+    "32": {
+      "id": "BTL_0116",
+      "speaker": "",
+      "tl_note": "Combines a traditional comedic \"hyottoko\" mask with \"No. 2\" (2-gou), echoing tokusatsu heroes like Kamen Rider No. 2."
+    },
+    "33": {
+      "id": "BTL_0120",
+      "speaker": "",
+      "tl_note": "Combines \"baka\" (idiot) with \"-maro,\" an archaic suffix associated with court nobles."
+    },
+    "34": {
+      "id": "BTL_0121",
+      "speaker": "",
+      "tl_note": "Parody combining Elvis Presley with a samurai."
+    },
+    "35": {
+      "id": "BTL_0122",
+      "speaker": "",
+      "tl_note": "A small abalone shellfish, also playing on 'bushi' (samurai/warrior)."
+    },
+    "36": {
+      "id": "BTL_0128",
+      "speaker": "",
+      "tl_note": "Portmanteau of 'tako' (octopus) and Mazinger/super robot naming conventions."
+    },
+    "37": {
+      "id": "BTL_0130",
+      "speaker": "",
+      "tl_note": "Binbogami, a traditional Japanese spirit that brings poverty and misfortune."
+    },
+    "38": {
+      "id": "BTL_0150",
+      "speaker": "",
+      "tl_note": "Pun combining Beelzebub with 'baby'."
+    },
+    "39": {
+      "id": "BTL_0226",
+      "speaker": "",
+      "tl_note": "'Serakon' is 90s otaku slang short for 'sailor-fuku complex' (an obsession with schoolgirl sailor uniforms)."
+    },
+    "40": {
+      "id": "DLG_0009",
+      "speaker": "Otaku",
+      "tl_note": "\"Bodycon\" (body-conscious) refers to the tight, form-fitting clubwear popular in early-1990s Japan."
+    },
+    "41": {
+      "id": "DLG_0042",
+      "speaker": "Female Customer",
+      "tl_note": "Parody of Dekavita C, a popular Japanese vitamin energy drink."
+    },
+    "42": {
+      "id": "DLG_0043",
+      "speaker": "Female Customer",
+      "tl_note": "Parody of Regain, a famous Japanese energy drink known for its late-80s/early-90s commercials."
+    },
+    "43": {
+      "id": "DLG_0059",
+      "speaker": "Snobby Girl",
+      "tl_note": "\"Takabii\" is early-90s Japanese slang short for takabisha (haughty/snobby)."
+    },
+    "44": {
+      "id": "DLG_0133",
+      "speaker": "",
+      "tl_note": "Pun on \"nozoki\" (peeping) and \"kii\" (key), forming \"Nozoki-key.\""
+    },
+    "45": {
+      "id": "DLG_0254",
+      "speaker": "Disco-Loving Girl",
+      "tl_note": "'Ikashichau' ('groovy/far out') is dated Showa-era slang, prompting the party's aside."
+    },
+    "46": {
+      "id": "DLG_0271",
+      "speaker": "Clerk",
+      "tl_note": "Parody of Hyuma Hoshi's 'Major League Training Cast' (Dai League Ball Yosei Gips) from the classic baseball manga/anime Kyojin no Hoshi (Star of the Giants)."
+    },
+    "47": {
+      "id": "DLG_0291",
+      "speaker": "Girl",
+      "tl_note": "\"Bodycon\" (body-conscious) refers to the tight-fitting clubwear popular in early-90s Japanese bubble-era discos like Juliana's Tokyo."
+    },
+    "48": {
+      "id": "DLG_0303",
+      "speaker": "High-Leg Girl",
+      "tl_note": "\"High-leg\" (hairegu) refers to the high-cut leotards or swimsuits popular in early-90s Japan."
+    },
+    "49": {
+      "id": "DLG_0319",
+      "speaker": "Receptionist",
+      "tl_note": "An \"Amanojaku\" is a Japanese yokai known for being contrary; here she jokes that someone who says \"no\" to every question must be an alien from Planet Amanojaku."
+    },
+    "50": {
+      "id": "DLG_0339",
+      "speaker": "Otaku",
+      "tl_note": "Kamaitachi (sickle weasel) is a Japanese yokai that rides whirlwinds and inflicts painless, razor-sharp cuts on passersby."
+    },
+    "51": {
+      "id": "DLG_0347",
+      "speaker": "Otaku",
+      "tl_note": "In Japanese slang, 'springtime' (haru) is associated with weirdos and eccentrics coming out of the woodwork."
+    },
+    "52": {
+      "id": "DLG_0354",
+      "speaker": "Nekketsu",
+      "tl_note": "Nosebleeds (hanaji) are a classic anime/manga trope indicating intense sexual arousal or excitement."
+    },
+    "53": {
+      "id": "DLG_0404",
+      "speaker": "Yun",
+      "tl_note": "Kamaitachi ('sickle weasel') is a Japanese yokai said to ride whirlwinds and inflict sharp, painless cuts, traditionally used to explain sudden vacuum-like wind gusts."
+    },
+    "54": {
+      "id": "DLG_0477",
+      "speaker": "Otaku",
+      "tl_note": "Parody of Queen frontman Freddie Mercury; the town itself is named \"Queen.\""
+    },
+    "55": {
+      "id": "DLG_0531",
+      "speaker": "Janitor",
+      "tl_note": "The Freddie 3 Brothers are a parody of Freddie Mercury, frontman of the rock band Queen (matching the nearby town of Queen)."
+    },
+    "56": {
+      "id": "DLG_0577",
+      "speaker": "Hotel Guest",
+      "tl_note": "\"Freddie Three Brothers\" (フレディ3兄弟) is a parody of Freddie Mercury, fitting the music and live-house theme of the area."
+    },
+    "57": {
+      "id": "DLG_0592",
+      "speaker": "Manager No. 2",
+      "tl_note": "\"PV\" stands for Promotional Video, the common Japanese music industry term for a music video."
+    },
+    "58": {
+      "id": "DLG_0658",
+      "speaker": "Haughty Woman",
+      "tl_note": "References 'otachidai' (raised dance platforms) made famous by Japanese bubble-era discos like Juliana's Tokyo."
+    },
+    "59": {
+      "id": "DLG_0674",
+      "speaker": "Man in Black",
+      "tl_note": "'Apoleon' is a parody of Napoleon cognac/brandy, a famous luxury status liquor in Japan."
+    },
+    "60": {
+      "id": "DLG_0697",
+      "speaker": "Receptionist",
+      "tl_note": "Parody of the famous catchphrase 'Itsumo yori ooku mawashite orimasu!' by the traditional Japanese umbrella-spinning acrobat duo Ebi-ichi Somegorou & Somemaru."
+    },
+    "61": {
+      "id": "DLG_0923",
+      "speaker": "",
+      "tl_note": "The keys (I, Ro, Ha, Ni) follow the traditional Japanese Iroha ordering, equivalent to A, B, C, D."
+    },
+    "62": {
+      "id": "DLG_1074",
+      "speaker": "Swordsman",
+      "tl_note": "Murasama Blade is a play on the famed Muramasa swordsmiths."
+    },
+    "63": {
+      "id": "DLG_1089",
+      "speaker": "Archaeologist Jones-hakase",
+      "tl_note": "A parody of Indiana Jones."
+    },
+    "64": {
+      "id": "DLG_1109",
+      "speaker": "",
+      "tl_note": "References \"Donna Donna,\" the folk song about a calf being led to slaughter."
+    },
+    "65": {
+      "id": "DLG_1116",
+      "speaker": "Stone Tablet",
+      "tl_note": "A play on the Japanese children's magic incantation \"Chichin Pui Pui\" (akin to \"abracadabra\"), replacing \"Pui\" with \"Bui.\""
+    },
+    "66": {
+      "id": "DLG_1288",
+      "speaker": "Soldier",
+      "tl_note": "\"Correction\" (shuusei) is a classic nod to Mobile Suit Zeta Gundam, where officers frequently beat subordinates to \"correct\" their attitude."
+    },
+    "67": {
+      "id": "DLG_1330",
+      "speaker": "Otaku",
+      "tl_note": "Parody of 'Masamune Blade' (swapping 'ma' and 'sa')."
+    },
+    "68": {
+      "id": "DLG_1337",
+      "speaker": "Sakebe-hakase",
+      "tl_note": "'Sakebe' (from sakebu, 'to shout') is a pun on his cousin 'Sukebe-hakase' (sukebe, 'pervert')."
+    },
+    "69": {
+      "id": "DLG_1377",
+      "speaker": "Customer",
+      "tl_note": "Reference to Robert Woodhead, co-creator of the Wizardry RPG series, where Ninjas are feared as ruthless killing machines."
+    },
+    "70": {
+      "id": "DLG_1427",
+      "speaker": "Boozy Old Man",
+      "tl_note": "Parody of Napoleon cognac, a classic high-end brandy in Japan."
+    },
+    "71": {
+      "id": "DLG_1428",
+      "speaker": "Boozy Old Man",
+      "tl_note": "Fundoshi is a traditional Japanese men's loincloth."
+    },
+    "72": {
+      "id": "DLG_1438",
+      "speaker": "See-Through Girl",
+      "tl_note": "Pun on 'tondemonai' (outrageous) and 'tonde kita' (flew/warped here)."
+    },
+    "73": {
+      "id": "DLG_1459",
+      "speaker": "Bondage Girl",
+      "tl_note": "Uses the Japanese slang term 'okama' (effeminate/queer man), reflecting 1990s Japanese pop-culture tropes."
+    },
+    "74": {
+      "id": "DLG_1482",
+      "speaker": "Otaku",
+      "tl_note": "Pun on Napoleon brandy/cognac and Apollo/Apollyon."
+    },
+    "75": {
+      "id": "DLG_1495",
+      "speaker": "",
+      "tl_note": "Fundoshi is a traditional Japanese loincloth."
+    },
+    "76": {
+      "id": "DLG_1504",
+      "speaker": "Nekketsu",
+      "tl_note": "'Yamaba' parodies Yamaha Music School, and 'High-EL' parodies Yamaha's Electone (EL) electronic organ."
+    },
+    "77": {
+      "id": "DLG_1507",
+      "speaker": "Freddie C",
+      "tl_note": "'Zamasu' and 'zansu' are affected comedic verbal tics, famously associated with Iyami from Osomatsu-kun and upper-class/snobby caricatures."
+    },
+    "78": {
+      "id": "DLG_1530",
+      "speaker": "Run",
+      "tl_note": "\"Freddie Three Brothers\" (Furedi 3-kyoudai) is a parody of Queen's Freddie Mercury, fitting the live-house and music theme of the area."
+    },
+    "79": {
+      "id": "DLG_1614",
+      "speaker": "Haughty Woman",
+      "tl_note": "In Japanese, Jonjon mishears 'otenami haiken' ('let's see your skill') as 'otenami haireken', prompting the woman to call her a 'sukapontan' (blockhead)."
+    },
+    "80": {
+      "id": "DLG_1658",
+      "speaker": "Exhausted Man",
+      "tl_note": "\"Gachoon!\" is a classic slapstick catchphrase by Japanese comedian Kei Tani (of the Crazy Cats) from the 1960s."
+    },
+    "81": {
+      "id": "DLG_1666",
+      "speaker": "Soldier",
+      "tl_note": "\"Shuusei\" (\"correction\") is a famous Mobile Suit Zeta Gundam reference for beating someone up to straighten them out."
+    },
+    "82": {
+      "id": "DLG_1698",
+      "speaker": "",
+      "tl_note": "In Japan, the Green Cross (Midori no Juuji) is the standard industrial safety symbol printed on construction hard hats."
+    },
+    "83": {
+      "id": "KTB_0088",
+      "speaker": "",
+      "tl_note": "Kamaitachi ('sickle weasel') is a Japanese folklore phenomenon where sudden whirlwind vacuums inflict sharp cuts. Nishikigoi are ornamental koi carp."
+    },
+    "84": {
+      "id": "KTB_0118",
+      "speaker": "",
+      "tl_note": "Kamaitachi is a Japanese folkloric and meteorological term for mysterious razor-like cuts caused by sudden wind vortices and vacuum pockets."
+    },
+    "85": {
+      "id": "KTB_0128",
+      "speaker": "",
+      "tl_note": "\"Sukebe\" means \"perverted/lecherous\" in Japanese, paired here as a gag name with Sakebe-hakase (\"sakebe\" = \"scream\")."
+    },
+    "86": {
+      "id": "KTB_0161",
+      "speaker": "",
+      "tl_note": "\"Otakky\" (オタッキー) is 90s Japanese slang meaning \"otaku-like\" or \"geeky.\""
+    },
+    "87": {
+      "id": "KTB_0259",
+      "speaker": "",
+      "tl_note": "'Hinomaru' refers to the Japanese sun-disc flag, acting as a stand-in for Japan, while 'Title Corp.' is a playful pun on real-world manufacturer/game-company naming."
+    },
+    "88": {
+      "id": "KTB_0331",
+      "speaker": "",
+      "tl_note": "\"Hinomaru\" (lit. \"sun disc\") is the name of the Japanese flag, making the Hinomaru Nation a stand-in for Japan."
+    },
+    "89": {
+      "id": "KTB_0397",
+      "speaker": "",
+      "tl_note": "Reference to the \"Old Ones\" and the Antarctic geometric ruins from H.P. Lovecraft's Cthulhu Mythos (At the Mountains of Madness)."
+    }
+  }
+}

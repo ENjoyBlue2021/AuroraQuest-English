@@ -1,0 +1,29 @@
+# Game disc images, BIOSes, audio dumps, and save files (never commit copyrighted assets)
+Aurora Quest - Otaku no Seiza in Another World (Japan)/
+Aurora Quest - Otaku no Seiza in Another World (English)/
+*.bin
+*.BIN
+*.cue
+*.iso
+*.pce
+*.sav
+*.mss
+*.wav
+*.ogg
+*.mp3
+extracted_audio/
+
+# Local emulators and build workspace
+Mesen2/
+Mesen Emulator (old, doesnt work)/
+work/
+
+# Intermediate translation batch scratch folders (merged into translation/aurora_script_db.json)
+translation/batches_in/
+translation/batches_out/
+translation/missing_batches/
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+.DS_Store

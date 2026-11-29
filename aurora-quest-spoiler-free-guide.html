@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurora Quest: Otaku no Seiza in Another World — Spoiler-Free Companion Guide</title>
+  <style>
+    :root {
+      --bg: #0c0f1a;
+      --bg-elevated: #14192b;
+      --bg-card: #1a2138;
+      --bg-subtle: #111626;
+      --border: #2a3558;
+      --border-glow: #4cc9f0;
+      --text: #e8edf8;
+      --text-muted: #9aa7c7;
+      --cyan: #4cc9f0;
+      --pink: #f72585;
+      --amber: #ffb703;
+      --green: #4ade80;
+      --purple: #b583ff;
+      --radius: 12px;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Yu Gothic", sans-serif;
+      background:
+        radial-gradient(circle at 12% 10%, rgba(76, 201, 240, 0.12), transparent 36%),
+        radial-gradient(circle at 88% 15%, rgba(247, 37, 133, 0.10), transparent 34%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    /* Header */
+    header.hero {
+      background: linear-gradient(135deg, rgba(26, 33, 56, 0.96), rgba(16, 21, 39, 0.98));
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--cyan);
+      border-radius: 16px;
+      padding: 26px 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .badge {
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(76, 201, 240, 0.14);
+      color: var(--cyan);
+      border: 1px solid rgba(76, 201, 240, 0.35);
+    }
+
+    .badge.pink {
+      background: rgba(247, 37, 133, 0.14);
+      color: #ff6fb5;
+      border-color: rgba(247, 37, 133, 0.38);
+    }
+
+    .badge.green {
+      background: rgba(74, 222, 128, 0.12);
+      color: var(--green);
+      border-color: rgba(74, 222, 128, 0.35);
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.55rem, 3vw, 2.15rem);
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.98rem;
+    }
+
+    .jp-sub {
+      color: var(--purple);
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    /* Navigation tabs */
+    .nav-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+      position: sticky;
+      top: 10px;
+      z-index: 20;
+      background: rgba(12, 15, 26, 0.88);
+      backdrop-filter: blur(10px);
+      padding: 10px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .nav-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 9px 14px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .nav-btn:hover {
+      color: var(--text);
+      border-color: var(--cyan);
+    }
+
+    .nav-btn.active {
+      background: rgba(76, 201, 240, 0.18);
+      color: #ffffff;
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 1px rgba(76, 201, 240, 0.35);
+    }
+
+    .nav-btn.highlight {
+      border-color: rgba(255, 183, 3, 0.55);
+      color: #ffd166;
+    }
+
+    .nav-btn.highlight.active {
+      background: rgba(255, 183, 3, 0.18);
+      border-color: var(--amber);
+      color: #fff3cc;
+      box-shadow: 0 0 0 1px rgba(255, 183, 3, 0.4);
+    }
+
+    .tab-panel {
+      display: none;
+      animation: fadeIn 0.2s ease;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Cards */
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .card.amber-accent {
+      border-left: 4px solid var(--amber);
+    }
+
+    .card.cyan-accent {
+      border-left: 4px solid var(--cyan);
+    }
+
+    .card.pink-accent {
+      border-left: 4px solid var(--pink);
+    }
+
+    .card.green-accent {
+      border-left: 4px solid var(--green);
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.32rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    h3 {
+      margin: 16px 0 8px;
+      font-size: 1.06rem;
+      color: var(--cyan);
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .jp {
+      display: inline-block;
+      font-size: 0.85em;
+      color: #d6bcff;
+      background: rgba(181, 131, 255, 0.14);
+      padding: 1px 7px;
+      border-radius: 6px;
+      border: 1px solid rgba(181, 131, 255, 0.25);
+      margin-left: 4px;
+      font-weight: 500;
+    }
+
+    /* Progressive Hint System */
+    .hint-tier {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin-top: 12px;
+      overflow: hidden;
+    }
+
+    .hint-toggle {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      color: var(--text);
+      padding: 13px 16px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      transition: background 0.15s ease;
+    }
+
+    .hint-toggle:hover {
+      background: rgba(76, 201, 240, 0.08);
+    }
+
+    .hint-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .tier-pill {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-weight: 800;
+    }
+
+    .tier-1 { background: rgba(74, 222, 128, 0.18); color: var(--green); }
+    .tier-2 { background: rgba(255, 183, 3, 0.18); color: var(--amber); }
+    .tier-3 { background: rgba(247, 37, 133, 0.2); color: #ff7ab8; }
+    .tier-lock { background: rgba(181, 131, 255, 0.2); color: var(--purple); }
+
+    .chevron {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      transition: transform 0.2s ease;
+    }
+
+    .hint-tier.open .chevron {
+      transform: rotate(180deg);
+      color: var(--cyan);
+    }
+
+    .hint-body {
+      display: none;
+      padding: 0 16px 15px;
+      border-top: 1px dashed rgba(255, 255, 255, 0.09);
+      padding-top: 12px;
+      color: #dce5f8;
+    }
+
+    .hint-tier.open .hint-body {
+      display: block;
+    }
+
+    /* Checklists */
+    .checklist {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0;
+    }
+
+    .checklist li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      margin-bottom: 6px;
+      background: rgba(17, 22, 38, 0.75);
+      border: 1px solid rgba(42, 53, 88, 0.7);
+      transition: opacity 0.15s ease;
+    }
+
+    .checklist input[type="checkbox"] {
+      margin-top: 4px;
+      width: 17px;
+      height: 17px;
+      accent-color: var(--cyan);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .checklist li.checked {
+      opacity: 0.58;
+      text-decoration: line-through;
+    }
+
+    /* Grids & Tables */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 14px;
+    }
+
+    .mini-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .mini-box h4 {
+      margin: 0 0 6px;
+      color: var(--amber);
+      font-size: 0.96rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      color: var(--cyan);
+      background: rgba(17, 22, 38, 0.9);
+      font-weight: 700;
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    tr:hover td {
+      background: rgba(76, 201, 240, 0.04);
+    }
+
+    /* Spoiler gate for later worlds */
+    .spoiler-banner {
+      background: rgba(247, 37, 133, 0.09);
+      border: 1px solid rgba(247, 37, 133, 0.35);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      font-size: 0.92rem;
+      color: #ffd6e9;
+    }
+
+    .step-list {
+      padding-left: 20px;
+      margin: 8px 0 0;
+    }
+
+    .step-list li {
+      margin-bottom: 8px;
+    }
+
+    .callout {
+      background: rgba(76, 201, 240, 0.09);
+      border: 1px solid rgba(76, 201, 240, 0.3);
+      border-radius: 10px;
+      padding: 12px 15px;
+      margin: 12px 0;
+      font-size: 0.93rem;
+    }
+
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .small-btn {
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
+    .small-btn:hover {
+      color: var(--text);
+      border-color: var(--cyan);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      margin-top: 28px;
+      opacity: 0.85;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="badge-row">
+        <span class="badge">PC Engine Super CD-ROM² (1993)</span>
+        <span class="badge green">Spoiler-Shielded</span>
+        <span class="badge pink">EN + 日本語 Reference</span>
+      </div>
+      <h1>Aurora Quest: Otaku no Seiza in Another World</h1>
+      <p class="subtitle">
+        <span class="jp-sub">オーロラクエスト おたくの星座 IN ANOTHER WORLD</span> — Easy-to-follow progressive hint guide.
+        Everything beyond your current spot stays hidden until you click it.
+      </p>
+    </header>
+
+    <nav class="nav-bar" aria-label="Guide Sections">
+      <button class="nav-btn highlight active" data-tab="metro-help">★ Stuck at Metro City?</button>
+      <button class="nav-btn" data-tab="basics">Basics &amp; Tips</button>
+      <button class="nav-btn" data-tab="world1">World 1: Vulcan</button>
+      <button class="nav-btn" data-tab="later-worlds">Worlds 2–5 (Spoiler-Locked)</button>
+      <button class="nav-btn" data-tab="glossary">JP / EN Glossary</button>
+    </nav>
+
+    <!-- ========================================================= -->
+    <!-- TAB 1: IMMEDIATE HELP FOR METRO CITY                      -->
+    <!-- ========================================================= -->
+    <section id="metro-help" class="tab-panel active">
+      <div class="card amber-accent">
+        <h2>★ Right Where You Are: Metro City <span class="jp">メトロ</span></h2>
+        <p>
+          You're in the right place! To get into the main disco in World 1, you need <strong>3 Ticket Stubs</strong>
+          <span class="jp">補助券</span> — one from each town's Manager. Metro is actually where you deal with
+          <strong>both Manager #2 and a hidden lead to Manager #3</strong>.
+        </p>
+        <p style="color: var(--text-muted); font-size: 0.92rem;">
+          Click one tier at a time below so you only reveal as much as you want:
+        </p>
+
+        <!-- Tier 1 -->
+        <div class="hint-tier">
+          <button class="hint-toggle" type="button">
+            <span class="hint-label">
+              <span class="tier-pill tier-1">Tier 1</span>
+              <span>Gentle Nudge (Where is Manager #2?)</span>
+            </span>
+            <span class="chevron">▼</span>
+          </button>
+          <div class="hint-body">
+            <p>
+              Head inside Metro's <strong>Live House</strong> <span class="jp">ライブハウス</span>.
+              Talk to everyone inside — Metro's Manager is right there waiting for you, and the patrons drop two big clues about
+              the <strong>Antique Shop</strong> <span class="jp">骨董品屋</span> and something strange <em>behind</em> the Live House.
+            </p>
+          </div>
+        </div>
+
+        <!-- Tier 2 -->
+        <div class="hint-tier">
+          <button class="hint-toggle" type="button">
+            <span class="hint-label">
+              <span class="tier-pill tier-2">Tier 2</span>
+              <span>Next Objective (What to do after talking to Manager #2)</span>
+            </span>
+            <span class="chevron">▼</span>
+          </button>
+          <div class="hint-body">
+            <p>
+              After Manager #2 gives you <strong>Ticket Stub 2</strong> <span class="jp">補助券２</span>, he asks for help with a monster
+              (a Paranoia <span class="jp">パラノイア</span>) squatting in Metro's <strong>Antique Shop</strong> <span class="jp">骨董品屋</span>.
+            </p>
+            <p>
+              Clear out the Antique Shop to earn a special key item from the shopkeeper — then take that item to the
+              <strong>unnatural crack</strong> <span class="jp">ひび割れ</span> behind the Live House.
+            </p>
+          </div>
+        </div>
+
+        <!-- Tier 3 -->
+        <div class="hint-tier">
+          <button class="hint-toggle" type="button">
+            <span class="hint-label">
+              <span class="tier-pill tier-3">Tier 3</span>
+              <span>Exact Step-by-Step for Metro City (No Plot Spoilers)</span>
+            </span>
+            <span class="chevron">▼</span>
+          </button>
+          <div class="hint-body">
+            <ol class="step-list">
+              <li>Enter the <strong>Live House</strong> <span class="jp">ライブハウス</span> in Metro and talk to the <strong>Manager</strong> to receive <strong>Ticket Stub 2</strong> <span class="jp">補助券２</span>.</li>
+              <li>Go to the <strong>Antique Shop</strong> <span class="jp">骨董品屋</span> in Metro. Speak with the owner — he'll promise you the <strong>Mirror of Truth</strong> <span class="jp">真実の鏡</span> if you clear out the monster inside.</li>
+              <li>Fight and defeat the monster inside the Antique Shop, then speak to the owner again to collect the <strong>Mirror of Truth</strong> <span class="jp">真実の鏡</span>.</li>
+              <li>Walk around to the <strong>back of the Live House</strong> until you spot an <strong>unnatural crack</strong> <span class="jp">ひび割れ</span>.</li>
+              <li>Open your item menu and <strong>use the Mirror of Truth</strong> directly in front of the crack.</li>
+              <li>Defeat the monster that appears — this rescues <strong>Cave's Manager (Manager #3)</strong>! You'll get <strong>Ticket Stub 3</strong> <span class="jp">補助券３</span> plus the <strong>Force Gem</strong> <span class="jp">フォースジェム</span> (which unlocks magic for Jonjon!).</li>
+            </ol>
+            <div class="callout">
+              <strong>Quick Sanity Check:</strong> Before you leave for the third town (Cave <span class="jp">ケイブ</span>), make sure you didn't miss the secret underground Flower Shop in <strong>Zipang</strong> <span class="jp">ジパング</span>! (Check the <em>World 1: Vulcan</em> tab if you aren't sure whether you got the Crystal Rose.)
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card cyan-accent">
+        <h2>World 1 Quick Progress Tracker</h2>
+        <p style="color: var(--text-muted); font-size: 0.92rem;">
+          Saves automatically in your browser so you can keep track between sessions.
+        </p>
+        <ul class="checklist">
+          <li>
+            <input type="checkbox" id="chk-zipang-stub1" />
+            <label for="chk-zipang-stub1"><strong>Zipang:</strong> Collected <strong>Ticket Stub 1</strong> <span class="jp">補助券１</span> from Manager #1</label>
+          </li>
+          <li>
+            <input type="checkbox" id="chk-zipang-rose" />
+            <label for="chk-zipang-rose"><strong>Zipang:</strong> Found the hidden passage behind the Boutique and got the <strong>Crystal Rose</strong> <span class="jp">水晶のバラ</span></label>
+          </li>
+          <li>
+            <input type="checkbox" id="chk-metro-stub2" />
+            <label for="chk-metro-stub2"><strong>Metro:</strong> Spoke to Manager #2 in the Live House for <strong>Ticket Stub 2</strong> <span class="jp">補助券２</span></label>
+          </li>
+          <li>
+            <input type="checkbox" id="chk-metro-mirror" />
+            <label for="chk-metro-mirror"><strong>Metro:</strong> Cleared the Antique Shop and got the <strong>Mirror of Truth</strong> <span class="jp">真実の鏡</span></label>
+          </li>
+          <li>
+            <input type="checkbox" id="chk-metro-stub3" />
+            <label for="chk-metro-stub3"><strong>Metro:</strong> Used the Mirror at the crack behind the Live House → got <strong>Ticket Stub 3</strong> <span class="jp">補助券３</span> &amp; <strong>Force Gem</strong> <span class="jp">フォースジェム</span></label>
+          </li>
+          <li>
+            <input type="checkbox" id="chk-cave-clear" />
+            <label for="chk-cave-clear"><strong>Cave:</strong> Finished the Disco sequence in Cave <span class="jp">ケイブ</span></label>
+          </li>
+        </ul>
+        <div class="toolbar">
+          <span>Progress is stored locally in this browser.</span>
+          <button class="small-btn" id="reset-checks" type="button">Reset All Checkboxes</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- TAB 2: BASICS & SPOILER-FREE TIPS                         -->
+    <!-- ========================================================= -->
+    <section id="basics" class="tab-panel">
+      <div class="card green-accent">
+        <h2>100% Spoiler-Free Survival Tips</h2>
+        <p>
+          <em>Aurora Quest</em> is a 1993 PC Engine CD remake of the Famicom RPG <em>Otaku no Seiza</em>. It's charming and quirky,
+          but it has a few classic 90s JRPG quirks that the game doesn't always explain clearly. Keep these in mind:
+        </p>
+
+        <div class="grid-2" style="margin-top: 14px;">
+          <div class="mini-box">
+            <h4>1. Carry Both Swords &amp; Guns</h4>
+            <p>
+              <strong>Swords</strong> hit a single enemy hard; <strong>Guns</strong> hit groups or all enemies.
+              Some enemies are resistant or immune to guns, so never sell your best sword just because you bought a gun.
+              Good news: <strong>you can swap weapons mid-battle!</strong>
+            </p>
+          </div>
+          <div class="mini-box">
+            <h4>2. Check Armor for Hidden Perks</h4>
+            <p>
+              Equipment isn't just raw Defense numbers. Several pieces of armor have hidden bonuses—like boosting
+              <strong>Max MP</strong> or granting <strong>elemental resistance</strong> (such as Fire). Read descriptions or test stats after equipping.
+            </p>
+          </div>
+          <div class="mini-box">
+            <h4>3. Always Check Town Computers (PCs)</h4>
+            <p>
+              Look for computer terminals inside <strong>Hospitals</strong>, on the <strong>2nd floor of Inns</strong>, or in public buildings.
+              They store regional maps, lore, enemy weaknesses, and crucial progression hints when NPCs feel vague.
+            </p>
+          </div>
+          <div class="mini-box">
+            <h4>4. Abuse the Blackjack Casino Later</h4>
+            <p>
+              When you run into underground casinos, play <strong>Blackjack</strong>. Betting limits scale up as the game progresses,
+              and hitting Blackjack multiple times in a single session awards <strong>special prize gear</strong> far stronger than what current shops sell.
+            </p>
+          </div>
+          <div class="mini-box">
+            <h4>5. Stock Up at Unique Shops</h4>
+            <p>
+              Not every town has every store type! For example, in World 1, the <strong>Drug Store</strong> <span class="jp">ドラッグストア</span>
+              is <em>only</em> in Zipang. Keep healing supplies topped off before diving into caves or back-alley dungeons.
+            </p>
+          </div>
+          <div class="mini-box">
+            <h4>6. Mind Your Item Slots &amp; Search Closely</h4>
+            <p>
+              Inventory space fills up fast—don't hoard outdated gear. Also, hidden stairs and secrets are often tucked behind buildings,
+              between trees, or under props (like trash cans and cracks in walls).
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card cyan-accent">
+        <h2>How the Game Structure Works (No Spoilers)</h2>
+        <p>
+          Your adventure travels across a series of <strong>Floating Cities</strong> <span class="jp">浮遊都市</span> connected by
+          <strong>Teleporter Centers</strong> <span class="jp">電送センター</span>. Each Floating City works like its own mini-chapter
+          with 2–4 towns, a quirky local mystery or fetch puzzle, and a signature challenge at the end before the next destination opens up.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- TAB 3: WORLD 1 FULL BREAKDOWN (VULCAN)                    -->
+    <!-- ========================================================= -->
+    <section id="world1" class="tab-panel">
+      <div class="card cyan-accent">
+        <h2>World 1: Floating City Vulcan <span class="jp">浮遊都市バルカン</span></h2>
+        <p>
+          World 1 consists of three towns: <strong>Zipang</strong> <span class="jp">ジパング</span> (south),
+          <strong>Metro</strong> <span class="jp">メトロ</span> (north), and <strong>Cave</strong> <span class="jp">ケイブ</span>.
+          Expand only the town you need help with!
+        </p>
+
+        <!-- Zipang -->
+        <div class="hint-tier">
+          <button class="hint-toggle" type="button">
+            <span class="hint-label">
+              <span class="tier-pill tier-1">Town 1</span>
+              <span>Zipang <span class="jp">ジパング</span> — Checklist &amp; Secret Flower Shop</span>
+            </span>
+            <span class="chevron">▼</span>
+          </button>
+          <div class="hint-body">
+            <p>If you already reached Metro, double-check that you grabbed everything here so you won't have to backtrack later:</p>
+            <ol class="step-list">
+              <li><strong>Drug Store:</strong> Zipang is the only town in World 1 with a Drug Store <span class="jp">ドラッグストア</span>. Stock up on healing items here.</li>
+              <li><strong>Ticket Stub 1:</strong> Talk to Zipang's Manager to get <strong>Ticket Stub 1</strong> <span class="jp">補助券１</span>.</li>
+              <li><strong>The Locked Flower Shop <span class="jp">花屋さん</span>:</strong> You can't walk through the front door. Instead, go <strong>behind the Boutique</strong> <span class="jp">ブティック</span> and look between the <strong>two trees</strong>. Check the <strong>trash can</strong> <span class="jp">ゴミバケツ</span> to uncover stairs to an underground passage.</li>
+              <li>Follow the passage into the back of the Flower Shop and beat the monster inside to earn the <strong>Crystal Rose</strong> <span class="jp">水晶のバラ</span> and the <strong>Peep Key</strong> <span class="jp">のぞキー</span>.</li>
+            </ol>
+          </div>
+        </div>
+
+        <!-- Metro -->
+        <div class="hint-tier open">
+          <button class="hint-toggle" type="button">
+            <span class="hint-label">
+              <span class="tier-pill tier-2">Town 2</span>
+              <span>Metro <span class="jp">メトロ</span> — Managers #2 &amp; #3 (Your Current Location)</span>
+            </span>
+            <span class="chevron">▼</span>
+          </button>
+          <div class="hint-body">
+            <ol class="step-list">
+              <li>Go to the <strong>Live House</strong> <span class="jp">ライブハウス</span> and speak to <strong>Manager #2</strong> to get <strong>Ticket Stub 2</strong> <span class="jp">補助券２</span>.</li>
+              <li>Visit the <strong>Antique Shop</strong> <span class="jp">骨董品屋</span> and agree to clear out the monster inside.</li>
+              <li>Defeat the monster and talk to the Antique Shop owner again to receive the <strong>Mirror of Truth</strong> <span class="jp">真実の鏡</span>.</li>
+              <li>Go <strong>behind the Live House</strong> and inspect/use the <strong>Mirror of Truth</strong> in front of the <strong>unnatural crack</strong> <span class="jp">ひび割れ</span>.</li>
+              <li>Defeat the monster behind the hidden path to free <strong>Cave's Manager (Manager #3)</strong>, earning <strong>Ticket Stub 3</strong> <span class="jp">補助券３</span> and the <strong>Force Gem</strong> <span class="jp">フォースジェム</span> (unlocks Jonjon's magic!).</li>
+            </ol>
+          </div>
+        </div>
+
+        <!-- Cave (Spoiler-collapsed) -->
+        <div class="hint-tier">
+          <button class="hint-toggle" type="button">
+            <span class="hint-label">
+              <span class="tier-pill tier-lock">Town 3 • Collapsed</span>
+              <span>Cave <span class="jp">ケイブ</span> — Click only after you have all 3 Ticket Stubs</span>
+            </span>
+            <span class="chevron">▼</span>
+          </button>
+          <div class="hint-body">
+            <p>With all 3 Ticket Stubs combined into an entry pass, head to <strong>Cave</strong> <span class="jp">ケイブ</span>:</p>
+            <ol class="step-list">
+              <li>Enter the main <strong>Disco</strong> in Cave and present the <strong>Crystal Rose</strong> <span class="jp">水晶のバラ</span> (from Zipang's Flower Shop).</li>
+              <li>You'll need one more dazzling gift! Head back to <strong>Metro's Antique Shop</strong> <span class="jp">骨董品屋</span> and get the <strong>Shining Diamond</strong> <span class="jp">輝くダイヤ</span>.</li>
+              <li>Return to the Disco in Cave, hand over the <strong>Shining Diamond</strong>, and prepare for World 1's boss battle!</li>
+              <li>Make sure your HP is topped off and Jonjon's newly unlocked magic is ready. Winning opens the path to World 2 via the Teleporter Center.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- TAB 4: LATER WORLDS (STRICTLY SPOILER-LOCKED)             -->
+    <!-- ========================================================= -->
+    <section id="later-worlds" class="tab-panel">
+      <div class="spoiler-banner">
+        <strong>Spoiler Shield Active:</strong> Everything below is locked behind click-to-open panels and focuses strictly on
+        <em>navigation and puzzle un-sticking</em> — no story twists, dialogue spoilers, or ending details. Only open a world once you actually arrive there!
+      </div>
+
+      <!-- World 2 -->
+      <div class="card">
+        <h2>World 2: Floating City Helios <span class="jp">浮遊都市ヘリオス</span></h2>
+        <p style="color: var(--text-muted); font-size: 0.92rem;">Towns: Selene <span class="jp">セレーネ</span> &amp; Helios <span class="jp">ヘリオス</span></p>
+        <div class="hint-tier">
+          <button class="hint-toggle" type="button">
+            <span class="hint-label">
+              <span class="tier-pill tier-lock">Click to Unlock</span>
+              <span>World 2 Navigation Hints (No Story Spoilers)</span>
+            </span>
+            <span class="chevron">▼</span>
+          </button>
+          <div class="hint-body">
+            <ul class="step-list">
+              <li><strong>Explore the 3 Northern Caves first:</strong> Each cave holds a special fashion "Wear" item designed to counter the force-fields of the 3 mini-bosses inside Helios's central Disco Tower.</li>
+              <li><strong>Match the Wear to the enemy:</strong> Equip the corresponding outfit to cancel each guardian's barrier as you climb the Disco floors.</li>
+              <li><strong>Stuck after beating all three?</strong> Visit <strong>Selene's Manager</strong> <span class="jp">セレーネのマネージャー</span>! You'll need to deliver a specific drink (<span class="jp">アポレオンの酒</span>) to unlock a teleporter to a secret final outfit (<span class="jp">ふんどし</span>). Equip it before challenging the top of the tower.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- World 3 -->
+      <div class="card">
+        <h2>World 3: Floating City Neptune <span class="jp">浮遊都市ネプチュン</span></h2>
+        <p style="color: var(--text-muted); font-size: 0.92rem;">Towns: Ambiente, Recipe, Branzo, Attic &amp; Tower of the Sun</p>
+        <div class="hint-tier">
+          <button class="hint-toggle" type="button">
+            <span class="hint-label">
+              <span class="tier-pill tier-lock">Click to Unlock</span>
+              <span>World 3 Navigation Hints (No Story Spoilers)</span>
+            </span>
+            <span class="chevron">▼</span>
+          </button>
+          <div class="hint-body">
+            <ul class="step-list">
+              <li><strong>Recommended clue-gathering route:</strong> Visit <strong>Recipe</strong> <span class="jp">レシピ</span> → <strong>Branzo</strong> <span class="jp">ブランゾ</span> → <strong>Attic</strong> <span class="jp">アティック</span> in that order to investigate the mystery keeping you out of Kings.</li>
+              <li><strong>Key NPCs &amp; Hidden Spots:</strong> Look for the underground entrance just east of the hotel, check the 2F casino in the Inn for a special item (1000 CT), and talk to Dr. Sakebe sitting on the <strong>southern bench</strong> in Branzo.</li>
+              <li><strong>When asked the 3-choice deduction question:</strong> Choose option <strong>B (Kamaitachi / <span class="jp">カマイタチ</span>)</strong>.</li>
+              <li><strong>Reaching the Tower of the Sun <span class="jp">太陽の塔</span>:</strong> Use the underground tunnel north of Recipe's Inn. Then use the ID Card through the basement of Branzo's Live House to enter Kings and plant the bomb on the marked X spot.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- World 4 -->
+      <div class="card">
+        <h2>World 4: Floating City Venus <span class="jp">浮遊都市ビーナス</span></h2>
+        <p style="color: var(--text-muted); font-size: 0.92rem;">Towns: Venus, Baibi, Queen, Casablanca</p>
+        <div class="hint-tier">
+          <button class="hint-toggle" type="button">
+            <span class="hint-label">
+              <span class="tier-pill tier-lock">Click to Unlock</span>
+              <span>World 4 Navigation Hints (No Story Spoilers)</span>
+            </span>
+            <span class="chevron">▼</span>
+          </button>
+          <div class="hint-body">
+            <ul class="step-list">
+              <li><strong>Unsealing the Ice Pillar:</strong> You need the <strong>Fire Crystal</strong> <span class="jp">ファイアクリスタル</span> to free the 4 sealed musical instruments in the hall.</li>
+              <li><strong>Finding the hidden pedestal:</strong> Take the eastern stairs down and head deeper to a room with <strong>6 spheres</strong>. One of them moves once you use <strong>Oil</strong> <span class="jp">オイル</span> on the pedestal on B2F, uncovering stairs to a red teleporter.</li>
+              <li>Defeat the monster in the central enclosed chamber to grab the Fire Crystal, then return to 1F and use it on the ice pillar.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- World 5 & Late Game -->
+      <div class="card">
+        <h2>World 5 &amp; Endgame Roadmap</h2>
+        <p style="color: var(--text-muted); font-size: 0.92rem;">Atlas <span class="jp">浮遊都市アトラス</span> &amp; Final Regions</p>
+        <div class="hint-tier">
+          <button class="hint-toggle" type="button">
+            <span class="hint-label">
+              <span class="tier-pill tier-lock">Click to Unlock</span>
+              <span>Late-Game Un-Sticking Tips (No Plot Spoilers)</span>
+            </span>
+            <span class="chevron">▼</span>
+          </button>
+          <div class="hint-body">
+            <ul class="step-list">
+              <li><strong>Illusion Town (Atlas):</strong> If townspeople won't talk to you or look suspicious, you're dealing with illusions—revisit earlier key disco/tower locations as prompted to shatter the illusions and restore the towns.</li>
+              <li><strong>Granderia &amp; Beyond:</strong> Always check the <strong>Cyber Library (2F of Inns)</strong> for boss elemental weaknesses (e.g., synthetic enemies are weak to Electricity; Naga is weak to Fire).</li>
+              <li><strong>Tunnel Orb Puzzle:</strong> Grab the <strong>Black Orb</strong> <span class="jp">黒い珠</span> from the priest's house in the northwest, drop it into the slot at the tunnel entrance, <em>pick it back up inside</em>, use it on the left door, and swap it on the pedestal for the <strong>White Orb</strong> <span class="jp">白い珠</span> to get past the giant blocking the tunnel.</li>
+              <li><strong>Endgame Goal:</strong> Gather all <strong>7 Sacred Swords</strong> <span class="jp">聖剣</span> and clear all four regional strongholds before heading to the final sanctuary.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- TAB 5: JAPANESE / ENGLISH GLOSSARY                        -->
+    <!-- ========================================================= -->
+    <section id="glossary" class="tab-panel">
+      <div class="card cyan-accent">
+        <h2>World 1 Quick Japanese ↔ English Glossary</h2>
+        <p>
+          Handy if you're playing the original Japanese PCE CD release (or using an OCR/screen translator where names sometimes shift slightly).
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>English Term</th>
+              <th>Japanese (In-Game)</th>
+              <th>Notes (Spoiler-Free)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Floating City Vulcan</td>
+              <td><span class="jp">浮遊都市バルカン</span></td>
+              <td>World 1 region</td>
+            </tr>
+            <tr>
+              <td>Zipang / Metro / Cave</td>
+              <td><span class="jp">ジパング</span> / <span class="jp">メトロ</span> / <span class="jp">ケイブ</span></td>
+              <td>The 3 towns of World 1</td>
+            </tr>
+            <tr>
+              <td>Live House</td>
+              <td><span class="jp">ライブハウス</span></td>
+              <td>Where Manager #2 is in Metro</td>
+            </tr>
+            <tr>
+              <td>Manager</td>
+              <td><span class="jp">マネージャー</span></td>
+              <td>Each town's manager holds a Ticket Stub</td>
+            </tr>
+            <tr>
+              <td>Ticket Stub (1 / 2 / 3)</td>
+              <td><span class="jp">補助券１・２・３</span></td>
+              <td>Collect all 3 to enter the Disco in Cave</td>
+            </tr>
+            <tr>
+              <td>Antique Shop</td>
+              <td><span class="jp">骨董品屋</span></td>
+              <td>Shop in Metro with a monster problem</td>
+            </tr>
+            <tr>
+              <td>Mirror of Truth</td>
+              <td><span class="jp">真実の鏡</span></td>
+              <td>Reveals hidden illusion paths (use at the crack!)</td>
+            </tr>
+            <tr>
+              <td>Crack / Crevice</td>
+              <td><span class="jp">ひび割れ</span></td>
+              <td>Behind Metro's Live House</td>
+            </tr>
+            <tr>
+              <td>Force Gem</td>
+              <td><span class="jp">フォースジェム</span></td>
+              <td>Unlocks magic for Jonjon</td>
+            </tr>
+            <tr>
+              <td>Crystal Rose</td>
+              <td><span class="jp">水晶のバラ</span></td>
+              <td>Found via the secret Flower Shop passage in Zipang</td>
+            </tr>
+            <tr>
+              <td>Shining Diamond</td>
+              <td><span class="jp">輝くダイヤ</span></td>
+              <td>From Metro's Antique Shop (needed in Cave)</td>
+            </tr>
+            <tr>
+              <td>Boutique / Flower Shop / Drug Store</td>
+              <td><span class="jp">ブティック</span> / <span class="jp">花屋さん</span> / <span class="jp">ドラッグストア</span></td>
+              <td>Key shops in Zipang</td>
+            </tr>
+            <tr>
+              <td>Teleporter Center</td>
+              <td><span class="jp">電送センター</span></td>
+              <td>Hub used to travel between Floating Cities</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      Aurora Quest: Otaku no Seiza in Another World — Spoiler-Free Companion Guide • Built to keep in a side tab while you play.
+    </footer>
+  </div>
+
+  <script>
+    // Tab switching
+    const navButtons = document.querySelectorAll('.nav-btn');
+    const panels = document.querySelectorAll('.tab-panel');
+
+    navButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-tab');
+        navButtons.forEach((b) => b.classList.remove('active'));
+        panels.forEach((p) => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(target).classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+
+    // Progressive hint toggles
+    document.querySelectorAll('.hint-toggle').forEach((toggle) => {
+      toggle.addEventListener('click', () => {
+        toggle.parentElement.classList.toggle('open');
+      });
+    });
+
+    // Persistent checklist
+    const STORAGE_KEY = 'aurora_quest_guide_checks_v1';
+    const checkboxes = document.querySelectorAll('.checklist input[type="checkbox"]');
+
+    function loadChecks() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+        checkboxes.forEach((cb) => {
+          cb.checked = Boolean(saved[cb.id]);
+          cb.closest('li').classList.toggle('checked', cb.checked);
+        });
+      } catch (e) {
+        // Ignore storage errors in restricted environments
+      }
+    }
+
+    function saveChecks() {
+      try {
+        const data = {};
+        checkboxes.forEach((cb) => {
+          data[cb.id] = cb.checked;
+        });
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+      } catch (e) {
+        // Ignore storage errors
+      }
+    }
+
+    checkboxes.forEach((cb) => {
+      cb.addEventListener('change', () => {
+        cb.closest('li').classList.toggle('checked', cb.checked);
+        saveChecks();
+      });
+    });
+
+    document.getElementById('reset-checks').addEventListener('click', () => {
+      checkboxes.forEach((cb) => {
+        cb.checked = false;
+        cb.closest('li').classList.remove('checked');
+      });
+      saveChecks();
+    });
+
+    loadChecks();
+  </script>
+</body>
+</html>

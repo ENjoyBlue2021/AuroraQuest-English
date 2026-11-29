@@ -1,0 +1,318 @@
+diff --git a/Core/Debugger/ScriptManager.cpp b/Core/Debugger/ScriptManager.cpp
+index 680fe593..5e114831 100644
+--- a/Core/Debugger/ScriptManager.cpp
++++ b/Core/Debugger/ScriptManager.cpp
+@@ -6,6 +6,7 @@
+ #include "Shared/Emulator.h"
+ #include "Shared/Video/DebugHud.h"
+ #include "Shared/MemoryOperationType.h"
++#include "PCE/PceFastDebug.h"
+ 
+ ScriptManager::ScriptManager(Debugger* debugger)
+ {
+@@ -73,6 +74,7 @@ void ScriptManager::RefreshMemoryCallbackFlags()
+ {
+ 	_isPpuMemoryCallbackEnabled = false;
+ 	_isCpuMemoryCallbackEnabled = false;
++	g_pceFastDebug.ResetScriptCallbacks();
+ 	for(unique_ptr<ScriptHost>& script : _scripts) {
+ 		script->RefreshMemoryCallbackFlags();
+ 	}
+diff --git a/Core/Debugger/ScriptingContext.cpp b/Core/Debugger/ScriptingContext.cpp
+index 24181ba6..a5853b4a 100644
+--- a/Core/Debugger/ScriptingContext.cpp
++++ b/Core/Debugger/ScriptingContext.cpp
+@@ -1,4 +1,5 @@
+ #include "pch.h"
++#include "PCE/PceFastDebug.h"
+ #include <algorithm>
+ #include <regex>
+ #include "Lua/lua.hpp"
+@@ -226,6 +227,11 @@ void ScriptingContext::RegisterMemoryCallback(CallbackType type, int startAddr,
+ 		_debugger->GetScriptManager()->EnablePpuMemoryCallbacks();
+ 	} else {
+ 		_debugger->GetScriptManager()->EnableCpuMemoryCallbacks();
++		if(type == CallbackType::Exec) {
++			g_pceFastDebug.AddExecCallback(startAddr, endAddr, memType == MemoryType::PceMemory);
++		} else {
++			g_pceFastDebug.hasCpuRwCallbacks = true;
++		}
+ 	}
+ 
+ 	_callbacks[(int)type].push_back(callback);
+@@ -239,6 +245,11 @@ void ScriptingContext::RefreshMemoryCallbackFlags()
+ 				_debugger->GetScriptManager()->EnablePpuMemoryCallbacks();
+ 			} else {
+ 				_debugger->GetScriptManager()->EnableCpuMemoryCallbacks();
++				if(i == (int)CallbackType::Exec) {
++					g_pceFastDebug.AddExecCallback((int)_callbacks[i][j].StartAddress, (int)_callbacks[i][j].EndAddress, _callbacks[i][j].MemType == MemoryType::PceMemory);
++				} else {
++					g_pceFastDebug.hasCpuRwCallbacks = true;
++				}
+ 			}
+ 		}
+ 	}
+diff --git a/Core/PCE/Debugger/PceDebugger.cpp b/Core/PCE/Debugger/PceDebugger.cpp
+index 362fea7d..5aaa5898 100644
+--- a/Core/PCE/Debugger/PceDebugger.cpp
++++ b/Core/PCE/Debugger/PceDebugger.cpp
+@@ -33,6 +33,42 @@
+ #include "Shared/SettingTypes.h"
+ #include "Shared/Emulator.h"
+ #include "Shared/MemoryOperationType.h"
++#include "PCE/PceFastDebug.h"
++
++PceFastDebugState g_pceFastDebug;
++
++void PceUpdateFastDebugState(Emulator* emu)
++{
++	Debugger* dbg = emu ? emu->InternalGetDebugger() : nullptr;
++	if(!dbg) {
++		g_pceFastDebug.fullDebug = false;
++		g_pceFastDebug.needPpuCycle = false;
++		g_pceFastDebug.needPpuAccess = false;
++		return;
++	}
++
++	IDebugger* mainDbg = dbg->GetMainDebugger();
++	if(!mainDbg) {
++		g_pceFastDebug.fullDebug = true;
++		g_pceFastDebug.needPpuCycle = true;
++		g_pceFastDebug.needPpuAccess = true;
++		return;
++	}
++
++	StepRequest* step = mainDbg->GetStepRequest();
++	bool pceDbgOn = emu->GetSettings()->CheckDebuggerFlag(DebuggerFlags::PceDebuggerEnabled);
++	bool traceOn = mainDbg->GetTraceLogger() && mainDbg->GetTraceLogger()->IsEnabled();
++	bool hasBp = mainDbg->GetBreakpointManager() && mainDbg->GetBreakpointManager()->HasBreakpoints();
++	bool hasStep = step && (step->StepCount > 0 || step->HasRequest);
++	bool stepBack = mainDbg->IsStepBack();
++	bool breakReq = dbg->HasBreakRequest();
++	bool hasPpuViewer = mainDbg->GetPpuTools() && mainDbg->GetPpuTools()->HasOpenedViewer();
++	bool hasPpuScript = dbg->GetScriptManager() && dbg->GetScriptManager()->HasPpuMemoryCallbacks();
++
++	g_pceFastDebug.fullDebug = pceDbgOn || traceOn || hasBp || hasStep || stepBack || breakReq || g_pceFastDebug.hasCpuRwCallbacks;
++	g_pceFastDebug.needPpuCycle = hasPpuViewer || hasStep || stepBack || breakReq;
++	g_pceFastDebug.needPpuAccess = g_pceFastDebug.fullDebug || hasPpuScript;
++}
+ 
+ PceDebugger::PceDebugger(Debugger* debugger) : IDebugger(debugger->GetEmulator())
+ {
+@@ -98,6 +134,10 @@ void PceDebugger::ProcessInstruction()
+ {
+ 	PceCpuState& state = _cpu->GetState();
+ 	uint16_t pc = state.PC;
++	if(!_settings->CheckDebuggerFlag(DebuggerFlags::PceDebuggerEnabled) && !_traceLogger->IsEnabled() && !_breakpointManager->HasBreakpoints() && _step->StepCount == 0 && !_step->HasRequest) {
++		InstructionProgress.LastMemOperation = MemoryOperationInfo(pc, _memoryManager->DebugRead(pc), MemoryOperationType::ExecOpCode, MemoryType::PceMemory);
++		return;
++	}
+ 	uint8_t opCode = _memoryManager->DebugRead(pc);
+ 	AddressInfo addressInfo = _memoryManager->GetAbsoluteAddress(pc);
+ 	MemoryOperationInfo operation(pc, opCode, MemoryOperationType::ExecOpCode, MemoryType::PceMemory);
+@@ -147,6 +187,9 @@ void PceDebugger::ProcessInstruction()
+ 
+ void PceDebugger::ProcessRead(uint32_t addr, uint8_t value, MemoryOperationType type)
+ {
++	if(!_settings->CheckDebuggerFlag(DebuggerFlags::PceDebuggerEnabled) && !_traceLogger->IsEnabled() && !_breakpointManager->HasBreakpoints() && _step->StepCount == 0 && !_step->HasRequest) {
++		return;
++	}
+ 	AddressInfo addressInfo = _memoryManager->GetAbsoluteAddress(addr);
+ 	MemoryOperationInfo operation(addr, value, type, MemoryType::PceMemory);
+ 	InstructionProgress.LastMemOperation = operation;
+@@ -205,6 +248,9 @@ void PceDebugger::ProcessRead(uint32_t addr, uint8_t value, MemoryOperationType
+ 
+ void PceDebugger::ProcessWrite(uint32_t addr, uint8_t value, MemoryOperationType type)
+ {
++	if(!_settings->CheckDebuggerFlag(DebuggerFlags::PceDebuggerEnabled) && !_traceLogger->IsEnabled() && !_breakpointManager->HasBreakpoints() && _step->StepCount == 0 && !_step->HasRequest) {
++		return;
++	}
+ 	AddressInfo addressInfo = _memoryManager->GetAbsoluteAddress(addr);
+ 	MemoryOperationInfo operation(addr, value, type, MemoryType::PceMemory);
+ 	InstructionProgress.LastMemOperation = operation;
+@@ -265,6 +311,9 @@ void PceDebugger::Step(int32_t stepCount, StepType type)
+ 		case StepType::SpecificScanline: step.BreakScanline = stepCount; break;
+ 	}
+ 	_step.reset(new StepRequest(step));
++	g_pceFastDebug.fullDebug = true;
++	g_pceFastDebug.needPpuCycle = true;
++	g_pceFastDebug.needPpuAccess = true;
+ }
+ 
+ StepBackConfig PceDebugger::GetStepBackConfig()
+diff --git a/Core/PCE/PceCpu.cpp b/Core/PCE/PceCpu.cpp
+index 828f3106..38a37236 100644
+--- a/Core/PCE/PceCpu.cpp
++++ b/Core/PCE/PceCpu.cpp
+@@ -1,4 +1,5 @@
+ #include "pch.h"
++#include "PCE/PceFastDebug.h"
+ #include "PceCpu.h"
+ #include "Shared/Emulator.h"
+ #include "Shared/EmuSettings.h"
+@@ -94,7 +95,9 @@ PceCpu::PceCpu(Emulator* emu, PceMemoryManager* memoryManager)
+ void PceCpu::Exec()
+ {
+ #ifndef DUMMYCPU
+-	_emu->ProcessInstruction<CpuType::Pce>();
++	if(g_pceFastDebug.fullDebug || (g_pceFastDebug.hasExecCallbacks && g_pceFastDebug.execBitmap[_state.PC])) {
++		_emu->ProcessInstruction<CpuType::Pce>();
++	}
+ #endif
+ 
+ 	//T flag is reset at the start of each instruction
+@@ -231,7 +234,9 @@ void PceCpu::Idle()
+ {
+ #ifndef DUMMYCPU
+ 	ProcessCpuCycle();
+-	_emu->ProcessIdleCycle<CpuType::Pce>();
++	if(g_pceFastDebug.fullDebug) {
++		_emu->ProcessIdleCycle<CpuType::Pce>();
++	}
+ #endif
+ }
+ 
+diff --git a/Core/PCE/PceMemoryManager.h b/Core/PCE/PceMemoryManager.h
+index 58c85341..c945a1ce 100644
+--- a/Core/PCE/PceMemoryManager.h
++++ b/Core/PCE/PceMemoryManager.h
+@@ -1,5 +1,6 @@
+ #pragma once
+ #include "pch.h"
++#include "PCE/PceFastDebug.h"
+ #include "PCE/PceTypes.h"
+ #include "PCE/IPceMapper.h"
+ #include "Shared/Emulator.h"
+@@ -116,13 +117,15 @@ __forceinline uint8_t PceMemoryManager::Read(uint16_t addr, MemoryOperationType
+ 	if(_cheatManager->HasCheats<CpuType::Pce>()) {
+ 		_cheatManager->ApplyCheat<CpuType::Pce>((bank << 13) | (addr & 0x1FFF), value);
+ 	}
+-	_emu->ProcessMemoryRead<CpuType::Pce>(addr, value, type);
++	if(g_pceFastDebug.fullDebug) {
++		_emu->ProcessMemoryRead<CpuType::Pce>(addr, value, type);
++	}
+ 	return value;
+ }
+ 
+ __forceinline void PceMemoryManager::Write(uint16_t addr, uint8_t value, MemoryOperationType type)
+ {
+-	if(_emu->ProcessMemoryWrite<CpuType::Pce>(addr, value, type)) {
++	if(!g_pceFastDebug.fullDebug || _emu->ProcessMemoryWrite<CpuType::Pce>(addr, value, type)) {
+ 		uint8_t bank = _state.Mpr[(addr & 0xE000) >> 13];
+ 		if(_mapper && _mapper->IsBankMapped(bank)) {
+ 			_mapper->Write(bank, addr, value);
+diff --git a/Core/PCE/PceVdc.cpp b/Core/PCE/PceVdc.cpp
+index 1defa7cc..8d72136f 100644
+--- a/Core/PCE/PceVdc.cpp
++++ b/Core/PCE/PceVdc.cpp
+@@ -1,4 +1,5 @@
+ #include "pch.h"
++#include "PCE/PceFastDebug.h"
+ #include "PCE/PceVdc.h"
+ #include "PCE/PceVce.h"
+ #include "PCE/PceVpc.h"
+@@ -99,7 +100,7 @@ void PceVdc::Exec()
+ 		ProcessEndOfScanline();
+ 	}
+ 
+-	if(!_isVdc2) {
++	if(!_isVdc2 && g_pceFastDebug.needPpuCycle) {
+ 		_emu->ProcessPpuCycle<CpuType::Pce>();
+ 	}
+ }
+diff --git a/Core/PCE/PceVpc.cpp b/Core/PCE/PceVpc.cpp
+index a1e00be3..78307fbc 100644
+--- a/Core/PCE/PceVpc.cpp
++++ b/Core/PCE/PceVpc.cpp
+@@ -1,4 +1,5 @@
+ #include "pch.h"
++#include "PCE/PceFastDebug.h"
+ #include "PCE/PceVpc.h"
+ #include "PCE/PceVdc.h"
+ #include "PCE/PceVce.h"
+@@ -279,14 +280,28 @@ void PceVpc::ProcessScanlineEnd(PceVdc* vdc, uint16_t scanline, uint16_t* rowBuf
+ 	}
+ }
+ 
++// extern double g_prof_emuRun;
++// extern double g_prof_endEvt;
++// extern double g_prof_notif;
++// extern double g_prof_conEof;
++
+ void PceVpc::SendFrame(PceVdc* vdc)
+ {
+ 	if(vdc == _vdc2) {
+ 		return;
+ 	}
+ 
++	// static auto lastSendEnd = std::chrono::steady_clock::now();
++	// auto t0 = std::chrono::steady_clock::now();
++	// g_prof_emuRun = std::chrono::duration<double, std::milli>(t0 - lastSendEnd).count();
++
+ 	_emu->ProcessEvent(EventType::EndFrame);
++	// auto t1 = std::chrono::steady_clock::now();
++	// g_prof_endEvt = std::chrono::duration<double, std::milli>(t1 - t0).count();
++
+ 	_emu->GetNotificationManager()->SendNotification(ConsoleNotificationType::PpuFrameDone, _currentOutBuffer);
++	// auto t2 = std::chrono::steady_clock::now();
++	// g_prof_notif = std::chrono::duration<double, std::milli>(t2 - t1).count();
+ 
+ 	bool forRewind = _emu->GetRewindManager()->IsRewinding();
+ 
+@@ -300,11 +315,17 @@ void PceVpc::SendFrame(PceVdc* vdc)
+ 		}
+ 	}
+ 
++	// auto t3 = std::chrono::steady_clock::now();
+ 	_console->ProcessEndOfFrame();
++	// auto t4 = std::chrono::steady_clock::now();
++	// g_prof_conEof = std::chrono::duration<double, std::milli>(t4 - t3).count();
++
+ 	_emu->ProcessEndOfFrame();
+ 
+ 	_console->GetControlManager()->UpdateInputState();
+ 	_console->GetControlManager()->UpdateControlDevices();
++	PceUpdateFastDebugState(_emu);
++	// lastSendEnd = std::chrono::steady_clock::now();
+ }
+ 
+ void PceVpc::DebugSendFrame()
+diff --git a/Core/PCE/PceFastDebug.h b/Core/PCE/PceFastDebug.h
+new file mode 100644
+index 00000000..7083f2db
+--- /dev/null
++++ b/Core/PCE/PceFastDebug.h
+@@ -0,0 +1,33 @@
++#pragma once
++#include <cstdint>
++#include <cstring>
++
++struct PceFastDebugState {
++	bool fullDebug = true;
++	bool needPpuCycle = true;
++	bool needPpuAccess = true;
++	bool hasExecCallbacks = false;
++	bool hasCpuRwCallbacks = false;
++	uint8_t execBitmap[0x10000] = {};
++
++	void ResetScriptCallbacks() {
++		hasExecCallbacks = false;
++		hasCpuRwCallbacks = false;
++		std::memset(execBitmap, 0, sizeof(execBitmap));
++	}
++
++	void AddExecCallback(int startAddr, int endAddr, bool isRelativePceMem) {
++		hasExecCallbacks = true;
++		if(!isRelativePceMem || startAddr < 0 || endAddr >= 0x10000) {
++			std::memset(execBitmap, 1, sizeof(execBitmap));
++		} else {
++			for(int a = startAddr; a <= endAddr; a++) {
++				execBitmap[a] = 1;
++			}
++		}
++	}
++};
++
++extern PceFastDebugState g_pceFastDebug;
++class Emulator;
++void PceUpdateFastDebugState(Emulator* emu);

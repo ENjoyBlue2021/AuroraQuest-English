@@ -1,0 +1,1199 @@
+{
+  "game": "Aurora Quest: Otaku no Seiza in Another World (オーロラクエスト おたくの星座 in Another World)",
+  "platform": "PC Engine Super CD-ROM²",
+  "year": 1993,
+  "tracks": [
+    {
+      "filename": "track_01.mp3",
+      "type": "CD Warning",
+      "notes": "Standard PC Engine HE System CD-ROM² data track warning",
+      "lines": [
+        {
+          "start": "00:00.50",
+          "end": "00:04.50",
+          "speaker": "Female Announcer",
+          "jp": "これは、HEシステムのCD-ROMディスクです。",
+          "en": "This is an HE System CD-ROM disc.",
+          "tl_note": "\"HE System\" (Home Entertainment System) was Hudson Soft and NEC's official branding for the PC Engine hardware."
+        },
+        {
+          "start": "00:05.00",
+          "end": "00:11.00",
+          "speaker": "Female Announcer",
+          "jp": "2曲目にコンピューター用データが入っていますので、再生しないでください。",
+          "en": "Because track 2 contains computer data, please do not play it.",
+          "tl_note": null
+        },
+        {
+          "start": "00:16.50",
+          "end": "00:20.50",
+          "speaker": "Female Announcer",
+          "jp": "これは、HEシステムのCD-ROMディスクです。",
+          "en": "This is an HE System CD-ROM disc.",
+          "tl_note": null
+        },
+        {
+          "start": "00:21.00",
+          "end": "00:27.00",
+          "speaker": "Female Announcer",
+          "jp": "2曲目にコンピューター用データが入っていますので、再生しないでください。",
+          "en": "Because track 2 contains computer data, please do not play it.",
+          "tl_note": null
+        },
+        {
+          "start": "00:32.50",
+          "end": "00:36.50",
+          "speaker": "Female Announcer",
+          "jp": "まもなく2曲目に入ります。止めてください。",
+          "en": "Track 2 will begin shortly. Please stop playback.",
+          "tl_note": null
+        }
+      ]
+    },
+    {
+      "filename": "track_03.mp3",
+      "type": "Instrumental BGM",
+      "notes": "Lighthearted, upbeat town/field synth-pop theme",
+      "lines": []
+    },
+    {
+      "filename": "track_04.mp3",
+      "type": "Instrumental BGM",
+      "notes": "Cheerful, bouncy town/overworld jazz-fusion theme",
+      "lines": []
+    },
+    {
+      "filename": "track_05.mp3",
+      "type": "Instrumental BGM",
+      "notes": "High-tempo, intense boss/battle synth-rock theme",
+      "lines": []
+    },
+    {
+      "filename": "track_06.mp3",
+      "type": "Instrumental BGM",
+      "notes": "Fast-paced, energetic synth-fusion battle/action theme",
+      "lines": []
+    },
+    {
+      "filename": "track_07.mp3",
+      "type": "Instrumental BGM",
+      "notes": "Melancholic orchestral/synth ballad theme",
+      "lines": []
+    },
+    {
+      "filename": "track_08.mp3",
+      "type": "Instrumental BGM",
+      "notes": "Upbeat, heroic synth-fusion RPG theme",
+      "lines": []
+    },
+    {
+      "filename": "track_09.mp3",
+      "type": "Voiced Cutscene",
+      "notes": "Narrator prologue: The Floating City, female dominance, and the protagonist (\"Otaku-chan\")",
+      "lines": [
+        {
+          "start": "00:00.50",
+          "end": "00:05.50",
+          "speaker": "Narrator",
+          "jp": "荒れ果てた地上と、その上に浮かぶ浮遊都市。",
+          "en": "The devastated surface, and the Floating City hovering above it.",
+          "tl_note": null
+        },
+        {
+          "start": "00:06.50",
+          "end": "00:11.00",
+          "speaker": "Narrator",
+          "jp": "対照的に存在する2つの生活様式は、",
+          "en": "These two contrasting ways of life were",
+          "tl_note": null
+        },
+        {
+          "start": "00:11.50",
+          "end": "00:19.50",
+          "speaker": "Narrator",
+          "jp": "歴史上何度目かの、そして人類最後の世界大戦が生み出したものであった。",
+          "en": "born from yet another—and humanity's final—World War in history.",
+          "tl_note": null
+        },
+        {
+          "start": "00:21.50",
+          "end": "00:28.50",
+          "speaker": "Narrator",
+          "jp": "浮遊都市という新たな大地の生活は、あらゆる苦役や危険から人々を解放したが、",
+          "en": "Life on the new land known as the Floating City liberated people from all manner of toil and danger, yet",
+          "tl_note": null
+        },
+        {
+          "start": "00:29.50",
+          "end": "00:36.00",
+          "speaker": "Narrator",
+          "jp": "刺激のない生活は、男の存在意義を薄れさせていった。",
+          "en": "a life without stimulation gradually faded away men's reason for being.",
+          "tl_note": null
+        },
+        {
+          "start": "00:37.50",
+          "end": "00:43.00",
+          "speaker": "Narrator",
+          "jp": "どこからともなく出現したオーロラ5人娘の絶大な力は、",
+          "en": "The immense power of the Aurora Five Maidens, who appeared out of nowhere,",
+          "tl_note": null
+        },
+        {
+          "start": "00:43.50",
+          "end": "00:49.50",
+          "speaker": "Narrator",
+          "jp": "女性の圧倒的な支持を受け、女性による支配は強大になっていった。",
+          "en": "received overwhelming support from women, and female dominance grew ever mightier.",
+          "tl_note": null
+        },
+        {
+          "start": "00:51.00",
+          "end": "00:56.00",
+          "speaker": "Narrator",
+          "jp": "そんな時、1人の男が立ち上がった。それが君だ。",
+          "en": "At such a time, one man stood up. That man is you.",
+          "tl_note": null
+        },
+        {
+          "start": "00:56.50",
+          "end": "01:02.50",
+          "speaker": "Narrator",
+          "jp": "君は、電送センターと呼ばれる建物の前で倒れていたという。",
+          "en": "It is said that you were found collapsed in front of a building called the Teleportation Center.",
+          "tl_note": "\"Densou Center\" (電送センター) literally means \"Electrical Transmission Center\", a classic retro sci-fi/RPG term for a teleporter facility."
+        },
+        {
+          "start": "01:03.00",
+          "end": "01:10.50",
+          "speaker": "Narrator",
+          "jp": "自分の名前と地上に住んでいたこと以外は、すべて記憶から失われていた。",
+          "en": "Aside from your own name and the fact that you lived on the surface, everything else had been lost from your memory.",
+          "tl_note": null
+        },
+        {
+          "start": "01:11.50",
+          "end": "01:17.50",
+          "speaker": "Narrator",
+          "jp": "浮遊都市ジュピターで「行き倒れのオタクちゃん」と有名になってしまったが、",
+          "en": "Though you ended up becoming famous in the Floating City Jupiter as \"The Collapsed Otaku-chan\",",
+          "tl_note": "\"Yukidaore\" (行き倒れ) refers to someone who collapses on the roadside. Pairing it with the cutesy \"Otaku-chan\" gives it a comedic, self-deprecating 90s otaku vibe."
+        },
+        {
+          "start": "01:18.00",
+          "end": "01:22.50",
+          "speaker": "Narrator",
+          "jp": "君は男の威厳を取り戻すべく立ち上がったのだ。",
+          "en": "you stood up to reclaim the dignity of men.",
+          "tl_note": null
+        },
+        {
+          "start": "01:23.50",
+          "end": "01:29.00",
+          "speaker": "Narrator",
+          "jp": "オーロラ5人娘に、自分が本物の男であると認めさせるために！",
+          "en": "To make the Aurora Five Maidens recognize that you are a real man!",
+          "tl_note": null
+        }
+      ]
+    },
+    {
+      "filename": "track_10.mp3",
+      "type": "Voiced Cutscene",
+      "notes": "Narrator lore intro: Goddess Maya, the twin dragons, and the Aurora Five Maidens",
+      "lines": [
+        {
+          "start": "00:00.50",
+          "end": "00:08.50",
+          "speaker": "Narrator",
+          "jp": "我々の住んでいる世界と別の次元、別の空間に、光の女神マーヤが住む神殿があるという。",
+          "en": "It is said that in another dimension, in a different space from the world we live in, there is a temple where Maya, the Goddess of Light, resides.",
+          "tl_note": null
+        },
+        {
+          "start": "00:11.00",
+          "end": "00:19.00",
+          "speaker": "Narrator",
+          "jp": "さらに、女神の危機に必ず出現するという一対の竜が別の時空におり、",
+          "en": "Furthermore, a pair of dragons said to always appear whenever the Goddess is in peril dwell in another time-space,",
+          "tl_note": null
+        },
+        {
+          "start": "00:19.50",
+          "end": "00:28.50",
+          "speaker": "Narrator",
+          "jp": "女神の神殿には、5人の衛士であるガード・オブ・オーロラ、通称「オーロラ5人娘」がその任についている。",
+          "en": "and at the Goddess's temple, five guardians—the Guard of Aurora, commonly known as the \"Aurora Five Maidens\"—serve at their post.",
+          "tl_note": "\"Aurora Gonin Musume\" (オーロラ5人娘) uses a classic 80s/90s idol-group / sentai naming style, literally \"The Five Aurora Girls/Maidens\"."
+        },
+        {
+          "start": "00:29.50",
+          "end": "00:38.00",
+          "speaker": "Narrator",
+          "jp": "オーロラ5人娘は女神の意思を代行し、世界が光に導かれるように暗黒と戦っている。",
+          "en": "Acting on behalf of the Goddess's will, the Aurora Five Maidens fight against the darkness so that the world may be guided by light.",
+          "tl_note": null
+        },
+        {
+          "start": "00:38.50",
+          "end": "00:41.50",
+          "speaker": "Narrator",
+          "jp": "彼女たちもまた、神の一員なのだ。",
+          "en": "They, too, are members of the divine.",
+          "tl_note": null
+        },
+        {
+          "start": "00:42.50",
+          "end": "00:48.50",
+          "speaker": "Narrator",
+          "jp": "果たして、浮遊都市に現れたオーロラ5人娘とは同一人物なのか？",
+          "en": "Are they truly the same people as the Aurora Five Maidens who appeared in the Floating City?",
+          "tl_note": null
+        },
+        {
+          "start": "00:49.00",
+          "end": "00:54.50",
+          "speaker": "Narrator",
+          "jp": "もし本物だとすれば、不可解な行動は何を意味するのか？",
+          "en": "If they are the real thing, what is the meaning behind their inexplicable actions?",
+          "tl_note": null
+        },
+        {
+          "start": "00:55.00",
+          "end": "00:58.50",
+          "speaker": "Narrator",
+          "jp": "それを突き止めるのは、君しかいない！",
+          "en": "You are the only one who can uncover the truth!",
+          "tl_note": null
+        }
+      ]
+    },
+    {
+      "filename": "track_11.mp3",
+      "type": "Voiced Cutscene",
+      "notes": "Aurora Five Maidens explain Indra's revival, the \"Arrow of Indra,\" and the hero Yuima",
+      "lines": [
+        {
+          "start": "00:05.00",
+          "end": "00:11.00",
+          "speaker": "Female 1",
+          "jp": "私たち5人が覚醒できたのは君のおかげよ。ありがとう。",
+          "en": "It's thanks to you that the five of us were able to awaken. Thank you.",
+          "tl_note": null
+        },
+        {
+          "start": "00:11.50",
+          "end": "00:15.50",
+          "speaker": "Female 1",
+          "jp": "浮遊都市の人々も気づくことができたようね。",
+          "en": "It looks like the people of the Floating City have finally come to their senses, too.",
+          "tl_note": null
+        },
+        {
+          "start": "00:16.00",
+          "end": "00:22.00",
+          "speaker": "Female 1",
+          "jp": "君も十分力をつけたし、四天王を恐れずに地上へ降りることができるわね。",
+          "en": "You've grown plenty strong as well, so you can descend to the surface without fearing the Four Heavenly Kings.",
+          "tl_note": "\"Shitennou\" (四天王, Four Heavenly Kings) is a staple JRPG/anime trope for a villain's four elite generals, originally derived from Buddhist cosmology."
+        },
+        {
+          "start": "00:24.00",
+          "end": "00:34.00",
+          "speaker": "Female 2",
+          "jp": "私たちが恐れていたことは、あなたの力が十分に発揮されないうちに、暗黒神の配下に見つかってしまわないかということでした。",
+          "en": "What we feared was that the minions of the Dark God would find you before your power could fully manifest.",
+          "tl_note": null
+        },
+        {
+          "start": "00:36.00",
+          "end": "00:43.00",
+          "speaker": "Female 3",
+          "jp": "暗黒神インドラはその力を確実に回復してるわ。女神様の神殿でね。",
+          "en": "The Dark God Indra is steadily recovering his strength—right inside the Goddess-sama's temple.",
+          "tl_note": null
+        },
+        {
+          "start": "00:44.00",
+          "end": "00:54.00",
+          "speaker": "Female 3",
+          "jp": "インドラが力を完全に復活させてしまえば、「インドラの矢」という精神エネルギー波を放出するのも時間の問題よ。",
+          "en": "Once Indra fully restores his power, it will only be a matter of time before he unleashes a psychic energy wave called the \"Arrow of Indra.\"",
+          "tl_note": "A nod to Hindu/Buddhist mythology, where Indra wields the Vajra (thunderbolt) and divine arrows—also a popular motif in 80s/90s manga/anime."
+        },
+        {
+          "start": "00:56.00",
+          "end": "01:02.00",
+          "speaker": "Female 4",
+          "jp": "インドラの矢は、次元を破壊する力を持っているの。",
+          "en": "The Arrow of Indra possesses the power to destroy dimensions.",
+          "tl_note": null
+        },
+        {
+          "start": "01:03.00",
+          "end": "01:16.00",
+          "speaker": "Female 4",
+          "jp": "そうなれば、このあらゆる時空や次元は原初に戻ってしまい、その影響を受けないインドラや配下の目指す暗黒の世界が創世されるでしょうね。",
+          "en": "If that happens, all space-time and dimensions will revert to their primordial state, and the world of darkness sought by Indra and his minions—who are unaffected by it—will be created.",
+          "tl_note": null
+        },
+        {
+          "start": "01:18.00",
+          "end": "01:24.50",
+          "speaker": "Female 5",
+          "jp": "それを防げるのは、竜神の心を受け継ぎ、力を得たあなただけなのです。",
+          "en": "The only one who can prevent that is you, who inherited the heart of the Dragon God and gained his power.",
+          "tl_note": null
+        },
+        {
+          "start": "01:25.50",
+          "end": "01:38.00",
+          "speaker": "Female 5",
+          "jp": "もう人々に忘れ去られた神話に語られる勇者ユイマは実存します。そして、あなたが彼の血を引くことは、すでに証明されているのですよ。",
+          "en": "The Hero Yuima, spoken of in myths now forgotten by the people, truly exists. And the fact that you carry his blood has already been proven.",
+          "tl_note": null
+        }
+      ]
+    },
+    {
+      "filename": "track_12.mp3",
+      "type": "Voiced Cutscene",
+      "notes": "Aurora Five Maidens grant the Aurora Pendant; protagonist removes his sunglasses",
+      "lines": [
+        {
+          "start": "00:05.00",
+          "end": "00:14.50",
+          "speaker": "Female 1",
+          "jp": "私たちがあなたを認めたということは、それだけであなたが勇者の血を引いているという証明になるの。",
+          "en": "The fact that we have acknowledged you is proof enough that you carry the blood of the Hero.",
+          "tl_note": null
+        },
+        {
+          "start": "00:18.00",
+          "end": "00:26.00",
+          "speaker": "Female 2",
+          "jp": "あなただったら、七振りの聖剣を携えてインドラに立ち向かい、勝利することができるわ！",
+          "en": "If it's you, you can wield the seven Sacred Swords, stand against Indra, and achieve victory!",
+          "tl_note": null
+        },
+        {
+          "start": "00:29.50",
+          "end": "00:39.50",
+          "speaker": "Female 3",
+          "jp": "ユイマはインドラを滅ぼすことはできませんでした。彼は自由意志で行動したわけではなかったから。でも…",
+          "en": "Yuima could not destroy Indra, because he did not act of his own free will. However...",
+          "tl_note": null
+        },
+        {
+          "start": "00:43.00",
+          "end": "00:53.00",
+          "speaker": "Female 4",
+          "jp": "あなたは違う。自由意志で立ち上がったあなたなら、永遠にインドラを消し去ることができますわ。",
+          "en": "You are different. You, who stood up of your own free will, can erase Indra for all eternity.",
+          "tl_note": null
+        },
+        {
+          "start": "00:57.00",
+          "end": "01:04.50",
+          "speaker": "Female 5",
+          "jp": "今こそ、散り散りになった残りの剣を求め、地上へ旅立つ時よ。",
+          "en": "Now is the time to journey to the surface in search of the remaining scattered swords.",
+          "tl_note": null
+        },
+        {
+          "start": "01:05.50",
+          "end": "01:16.50",
+          "speaker": "Female 2",
+          "jp": "これは君の運命だったの。でも、君が自分で選択した道だもの。胸を張って、誇りに思ってね。",
+          "en": "This was your destiny. Still, it's the path you chose for yourself. Hold your head high and be proud, okay?",
+          "tl_note": null
+        },
+        {
+          "start": "01:17.50",
+          "end": "01:25.00",
+          "speaker": "Narrator",
+          "jp": "オーロラペンダントが輝きを増している。君は、精神が高揚していく感覚を覚えた。",
+          "en": "The Aurora Pendant's glow intensifies. You feel your spirit surging upward.",
+          "tl_note": null
+        },
+        {
+          "start": "01:26.50",
+          "end": "01:33.50",
+          "speaker": "Narrator",
+          "jp": "君はおもむろにサングラスを外した。自分に覆いかぶさっていた何かを取り去るように。",
+          "en": "Slowly, you take off your sunglasses—as if casting off something that had been weighing down upon you.",
+          "tl_note": null
+        },
+        {
+          "start": "01:35.50",
+          "end": "01:47.50",
+          "speaker": "Narrator",
+          "jp": "オーロラ5人娘の思いがペンダントに集結していく。優しさ、美しさ、知識、力、堅忍…その思いは、君に新たな力をもたらした。",
+          "en": "The feelings of the Aurora Five Maidens converge into the pendant. Kindness, beauty, knowledge, strength, perseverance... Those feelings granted you a new power.",
+          "tl_note": null
+        },
+        {
+          "start": "01:51.00",
+          "end": "02:02.00",
+          "speaker": "Female 4",
+          "jp": "及ばずながら、あなたのお力になりましょう。さあ、地上へ。聖剣を求めて旅立つのです！",
+          "en": "Though our strength may be humble, we shall lend you our aid. Now, to the surface—set forth in search of the Sacred Swords!",
+          "tl_note": null
+        }
+      ]
+    },
+    {
+      "filename": "track_13.mp3",
+      "type": "Voiced Cutscene",
+      "notes": "Indra attacks; allies and the Aurora Five Maidens lend their power to the Sacred Sword",
+      "lines": [
+        {
+          "start": "00:00.50",
+          "end": "00:14.50",
+          "speaker": "Indra",
+          "jp": "あの小娘どもの助力があったとはいえ、たかが人間がよくぞそこまで力を得たものだ。しかし、邪魔する者を生かしておくわけにはいかん。",
+          "en": "Even with the aid of those little wenches, for a mere human to gain such power is impressive. However, I cannot let anyone who stands in my way live.",
+          "tl_note": null
+        },
+        {
+          "start": "00:26.50",
+          "end": "00:37.50",
+          "speaker": "Male 1",
+          "jp": "聖剣が呼んでいる！僕の力が役に立つなら、僕は…今の僕は、君のために死ねる！",
+          "en": "The Sacred Sword is calling! If my power can be of use, I... right now, I can die for you!",
+          "tl_note": null
+        },
+        {
+          "start": "00:40.00",
+          "end": "00:48.50",
+          "speaker": "Female 1",
+          "jp": "あたしの力、信じてやってみる！どうなったって構わない！",
+          "en": "I'll believe in my own power and give it a shot! I don't care what happens to me!",
+          "tl_note": null
+        },
+        {
+          "start": "00:51.00",
+          "end": "01:02.00",
+          "speaker": "Female 2",
+          "jp": "これは、竜神の意識…私の力が役に立つなら、あなたに力を託します！",
+          "en": "This is the Dragon God's consciousness... If my power can help, I entrust it to you!",
+          "tl_note": null
+        },
+        {
+          "start": "01:03.00",
+          "end": "01:10.50",
+          "speaker": "Female 3",
+          "jp": "聖剣の輝きが戻っていく…竜神様、私に力を！",
+          "en": "The Sacred Sword's radiance is returning... Dragon God-sama, grant me strength!",
+          "tl_note": null
+        },
+        {
+          "start": "01:13.00",
+          "end": "01:21.50",
+          "speaker": "Female 4",
+          "jp": "インドラの精神波動を超えるため、私たちと竜神様、あなたの力を合わせましょう！",
+          "en": "To surpass Indra's psychic waves, let us combine our power with yours, Dragon God-sama!",
+          "tl_note": null
+        },
+        {
+          "start": "01:24.00",
+          "end": "01:33.00",
+          "speaker": "Female 5",
+          "jp": "力強い意識を感じます。竜神様、あなたの力が一つに…！",
+          "en": "I feel a powerful consciousness. Dragon God-sama, your power is becoming one...!",
+          "tl_note": null
+        },
+        {
+          "start": "01:35.00",
+          "end": "01:44.00",
+          "speaker": "Female 6",
+          "jp": "今、みんなの思いは一つになるわ。竜神の力が、ここに蘇るのよ！",
+          "en": "Now, everyone's feelings are becoming one. The power of the Dragon God is reviving right here!",
+          "tl_note": null
+        }
+      ]
+    },
+    {
+      "filename": "track_14.mp3",
+      "type": "Voiced Cutscene",
+      "notes": "Mysterious voice encouraging the protagonist to rise, followed by Indra laughing",
+      "lines": [
+        {
+          "start": "00:00.50",
+          "end": "00:08.50",
+          "speaker": "Deep Male Voice",
+          "jp": "さあ、立ち上がるのだ。汝は新たな世界の創世を担う者。",
+          "en": "Now, rise! Thou art the one who bears the genesis of a new world.",
+          "tl_note": null
+        },
+        {
+          "start": "00:09.50",
+          "end": "00:16.50",
+          "speaker": "Deep Male Voice",
+          "jp": "皆の意識は汝と一つになった。恐れることはない！",
+          "en": "Everyone's consciousness has become one with thee. Have no fear!",
+          "tl_note": null
+        },
+        {
+          "start": "00:17.50",
+          "end": "00:26.50",
+          "speaker": "Deep Male Voice",
+          "jp": "インドラも汝の意識に同調している。汝の行動に期待を抱いている。",
+          "en": "Even Indra is resonating with thy consciousness. He holds expectations for thy actions.",
+          "tl_note": null
+        },
+        {
+          "start": "00:27.50",
+          "end": "00:36.50",
+          "speaker": "Deep Male Voice",
+          "jp": "インドラの、そしてマーヤの呪縛を断ち切り、この世界を作るのだ！我が子よ！",
+          "en": "Sever the spell of Indra, and of Maya, and create this world! My child!",
+          "tl_note": null
+        },
+        {
+          "start": "00:40.00",
+          "end": "00:50.00",
+          "speaker": "Indra",
+          "jp": "ふふふ…ははははは！あれを食らって生きておられる人間がいたとはな。",
+          "en": "Hehehe... Hahahaha! To think there was a human who could survive taking that hit.",
+          "tl_note": null
+        },
+        {
+          "start": "00:51.00",
+          "end": "00:56.50",
+          "speaker": "Indra",
+          "jp": "ふふふ…そうこなくてはな。",
+          "en": "Hehehe... Now that's more like it.",
+          "tl_note": null
+        }
+      ]
+    },
+    {
+      "filename": "track_15.mp3",
+      "type": "Voiced Cutscene",
+      "notes": "Final boss Indra's defeat, temple collapse, and Goddess Maya's farewell",
+      "lines": [
+        {
+          "start": "00:05.00",
+          "end": "00:13.00",
+          "speaker": "Indra",
+          "jp": "お前は…私を超える力を得たのだな。",
+          "en": "You... have obtained power that surpasses my own.",
+          "tl_note": null
+        },
+        {
+          "start": "00:16.50",
+          "end": "00:26.50",
+          "speaker": "Indra",
+          "jp": "そうだろう、竜神よ。お前は人間と融合して、私たちの過ちを犯さずに済んだのだな。",
+          "en": "That's right, Dragon God. By merging with a human, you avoided repeating our mistakes.",
+          "tl_note": null
+        },
+        {
+          "start": "00:28.00",
+          "end": "00:34.50",
+          "speaker": "Indra",
+          "jp": "人間は愚かだ。しかし、可能性は秘めている。",
+          "en": "Humans are foolish. However, they hold hidden potential.",
+          "tl_note": null
+        },
+        {
+          "start": "00:36.00",
+          "end": "00:46.50",
+          "speaker": "Indra",
+          "jp": "神が生み出し、可能性を秘めたる者よ。私たちが犯した過ちを繰り返すでないぞ。",
+          "en": "O one born of the gods, who holds hidden potential... Do not repeat the mistakes we made.",
+          "tl_note": null
+        },
+        {
+          "start": "00:48.50",
+          "end": "00:59.00",
+          "speaker": "Indra",
+          "jp": "この私が味わってきた孤独と、神を超えてしまった愚かさを耐えるのだ。",
+          "en": "Endure the solitude I have tasted, and the folly of having surpassed the gods.",
+          "tl_note": null
+        },
+        {
+          "start": "01:01.00",
+          "end": "01:09.00",
+          "speaker": "Indra",
+          "jp": "私たちはこの次元から姿を消す。消されることを望んでいたのだ。",
+          "en": "We shall vanish from this dimension. We wished to be erased.",
+          "tl_note": null
+        },
+        {
+          "start": "01:10.50",
+          "end": "01:16.00",
+          "speaker": "Indra",
+          "jp": "もう、私たちの出る幕…ではない。",
+          "en": "It is no longer... our turn on the stage.",
+          "tl_note": null
+        },
+        {
+          "start": "01:17.50",
+          "end": "01:21.50",
+          "speaker": "Female",
+          "jp": "神殿が…消えていく！",
+          "en": "The temple is... disappearing!",
+          "tl_note": null
+        },
+        {
+          "start": "01:41.00",
+          "end": "01:46.00",
+          "speaker": "Narrator",
+          "jp": "気がつくと、君は地上に立っていた。",
+          "en": "When you came to, you were standing on the surface.",
+          "tl_note": null
+        },
+        {
+          "start": "01:47.50",
+          "end": "01:50.00",
+          "speaker": "Narrator",
+          "jp": "聖剣が目の前にある。",
+          "en": "The Sacred Sword lay right before your eyes.",
+          "tl_note": null
+        },
+        {
+          "start": "01:51.50",
+          "end": "02:01.00",
+          "speaker": "Narrator",
+          "jp": "どうやら、オーロラ5人娘と熱血、ジョンジョンが力を振り絞って転送してくれたようだ。",
+          "en": "It seems the Aurora Five Maidens, Nekketsu, and Jonjon used the last of their strength to teleport you here.",
+          "tl_note": "\"Nekketsu\" (熱血) literally means \"Hot-Blooded\", a classic 80s/90s shonen/otaku archetype name."
+        },
+        {
+          "start": "02:03.50",
+          "end": "02:13.00",
+          "speaker": "Maya",
+          "jp": "竜神たちよ、ありがとう。いえ、今は違いますね。",
+          "en": "Thank you, Dragon Gods. No—that's not who you are anymore, is it?",
+          "tl_note": null
+        },
+        {
+          "start": "02:15.00",
+          "end": "02:21.50",
+          "speaker": "Maya",
+          "jp": "あなたの仲間たちにも感謝しなければなりませんね。",
+          "en": "I must also thank your companions.",
+          "tl_note": null
+        },
+        {
+          "start": "02:23.00",
+          "end": "02:32.00",
+          "speaker": "Maya",
+          "jp": "案ずることはありませんわ。あなたの素晴らしい仲間たちとは、再び出会えるでしょう。",
+          "en": "There is no need to worry. You will surely meet your wonderful companions again.",
+          "tl_note": null
+        },
+        {
+          "start": "02:36.50",
+          "end": "02:44.00",
+          "speaker": "Maya",
+          "jp": "あなたがインドラを倒した時から、次なる試練が始まっています。",
+          "en": "From the moment you defeated Indra, the next trial has begun.",
+          "tl_note": null
+        },
+        {
+          "start": "02:45.00",
+          "end": "02:51.50",
+          "speaker": "Maya",
+          "jp": "この世界を再建するという、大いなる創世です。",
+          "en": "It is the grand genesis of rebuilding this world.",
+          "tl_note": null
+        },
+        {
+          "start": "02:53.00",
+          "end": "02:57.00",
+          "speaker": "Maya",
+          "jp": "あなたに出会えてよかった。",
+          "en": "I'm glad I met you.",
+          "tl_note": null
+        },
+        {
+          "start": "02:58.50",
+          "end": "03:05.00",
+          "speaker": "Maya",
+          "jp": "人間に後を任せても大丈夫だとわかったから。",
+          "en": "Because I now know it's alright to leave the future to humanity.",
+          "tl_note": null
+        },
+        {
+          "start": "03:07.00",
+          "end": "03:22.00",
+          "speaker": "Maya",
+          "jp": "人間とは可能性に満ち、強く、弱く…そして何よりも、愛おしい私たちの子供ですから。",
+          "en": "Humans are full of potential, strong, weak... and above all, our beloved children.",
+          "tl_note": null
+        },
+        {
+          "start": "03:24.00",
+          "end": "03:32.00",
+          "speaker": "Maya",
+          "jp": "その子供たちの繁栄と私たちの存在を秤にかけたら、",
+          "en": "If you weigh the prosperity of those children against our own existence,",
+          "tl_note": null
+        },
+        {
+          "start": "03:33.50",
+          "end": "03:40.00",
+          "speaker": "Maya",
+          "jp": "考えずとも、私たちが消えていく道を取るべきでしょう。",
+          "en": "without even thinking, we ought to choose the path where we fade away.",
+          "tl_note": null
+        },
+        {
+          "start": "03:41.50",
+          "end": "03:45.00",
+          "speaker": "Maya",
+          "jp": "私たちがそうしてきたように。",
+          "en": "Just as we have always done.",
+          "tl_note": null
+        },
+        {
+          "start": "03:46.50",
+          "end": "03:54.50",
+          "speaker": "Maya",
+          "jp": "私はいいのです。消えゆく運命なのですから。",
+          "en": "I am fine. It is my destiny to fade away.",
+          "tl_note": null
+        },
+        {
+          "start": "03:56.00",
+          "end": "04:12.50",
+          "speaker": "Maya",
+          "jp": "あなたが、あなたの手で世界を創世した時、私はあなたを愛する一人の女として、人間の作る世界に現れるでしょう。",
+          "en": "When you create the world with your own hands, I shall appear in that human-made world as a single woman who loves you.",
+          "tl_note": null
+        },
+        {
+          "start": "04:16.50",
+          "end": "04:20.50",
+          "speaker": "Maya",
+          "jp": "でも、これだけは忘れないでください。",
+          "en": "However, please never forget this one thing:",
+          "tl_note": null
+        },
+        {
+          "start": "04:22.50",
+          "end": "04:31.50",
+          "speaker": "Maya",
+          "jp": "決して邪な思いで世界を繁栄させてはならないということを。",
+          "en": "Never allow the world to prosper through wicked intentions.",
+          "tl_note": null
+        },
+        {
+          "start": "04:33.50",
+          "end": "04:39.50",
+          "speaker": "Maya",
+          "jp": "あなたの思いはわかりました。ありがとう。",
+          "en": "I understand your feelings. Thank you.",
+          "tl_note": null
+        }
+      ]
+    },
+    {
+      "filename": "track_16.mp3",
+      "type": "Voiced Cutscene",
+      "notes": "Ending narration: Sunrise over the new world",
+      "lines": [
+        {
+          "start": "00:14.50",
+          "end": "00:21.50",
+          "speaker": "Narrator",
+          "jp": "朝日が昇り始めていた。まさに、新しい世界の幕開けであった。",
+          "en": "The morning sun was beginning to rise. It was truly the dawn of a new world.",
+          "tl_note": null
+        },
+        {
+          "start": "00:23.00",
+          "end": "00:28.50",
+          "speaker": "Narrator",
+          "jp": "空は明るさを増していき、辺りを赤く染め上げる。",
+          "en": "The sky grew brighter, dyeing the surroundings in crimson.",
+          "tl_note": null
+        },
+        {
+          "start": "00:29.50",
+          "end": "00:32.00",
+          "speaker": "Narrator",
+          "jp": "潮騒が耳に心地よい。",
+          "en": "The roar of the tide was soothing to the ears.",
+          "tl_note": null
+        },
+        {
+          "start": "00:33.00",
+          "end": "00:39.50",
+          "speaker": "Narrator",
+          "jp": "失ったものはあまりにも大きかったが、もう取り戻すことができないわけではなかった。",
+          "en": "What had been lost was far too great, yet it was not as if it could never be reclaimed.",
+          "tl_note": null
+        },
+        {
+          "start": "00:41.00",
+          "end": "00:44.00",
+          "speaker": "Narrator",
+          "jp": "また必ず出会う時が来る。",
+          "en": "The time will surely come when you meet again.",
+          "tl_note": null
+        },
+        {
+          "start": "00:45.00",
+          "end": "00:50.00",
+          "speaker": "Narrator",
+          "jp": "そう信じる君の心は、落ち着きを取り戻していた。",
+          "en": "Believing so, your heart had regained its calm.",
+          "tl_note": null
+        },
+        {
+          "start": "00:52.00",
+          "end": "00:57.50",
+          "speaker": "Narrator",
+          "jp": "使命を果たしたという充実感が、心の中を満たしていた。",
+          "en": "A sense of fulfillment from having accomplished your mission filled your heart.",
+          "tl_note": null
+        },
+        {
+          "start": "00:59.50",
+          "end": "01:06.50",
+          "speaker": "Narrator",
+          "jp": "静まり返った地表を流れる優しい風が、慰めるように君の頬を軽く撫でていった。",
+          "en": "A gentle breeze flowing across the quieted surface lightly brushed your cheek as if to comfort you.",
+          "tl_note": null
+        },
+        {
+          "start": "01:08.00",
+          "end": "01:14.50",
+          "speaker": "Narrator",
+          "jp": "山脈の隙間から漏れ出す太陽の暖かな光が、君を包み込んでいく。",
+          "en": "The warm light of the sun spilling through the gaps in the mountain range enveloped you.",
+          "tl_note": null
+        },
+        {
+          "start": "01:15.50",
+          "end": "01:22.00",
+          "speaker": "Narrator",
+          "jp": "希望と光に満ちた、君の未来を暗示するかのように。",
+          "en": "As if foretelling your future, filled with hope and light.",
+          "tl_note": null
+        }
+      ]
+    },
+    {
+      "filename": "track_17.mp3",
+      "type": "Voiced Cutscene",
+      "notes": "Aurora Five Maidens looking down at Earth from space before descending",
+      "lines": [
+        {
+          "start": "00:08.50",
+          "end": "00:15.50",
+          "speaker": "Female 1",
+          "jp": "荒れ果てているって聞いたけど、それほど荒廃した感じじゃないわね。",
+          "en": "I heard it was devastated, but it doesn't really look that ruined.",
+          "tl_note": null
+        },
+        {
+          "start": "00:16.50",
+          "end": "00:25.50",
+          "speaker": "Female 2",
+          "jp": "宇宙から見下ろせばこんなものよ。地上へ降りてしまうと、この美しさは見かけだと気づくことになるわ。",
+          "en": "Looking down from space, that's just how it appears. Once you descend to the surface, you'll realize this beauty is only superficial.",
+          "tl_note": null
+        },
+        {
+          "start": "00:26.00",
+          "end": "00:34.50",
+          "speaker": "Female 3",
+          "jp": "宇宙から眺める綺麗な星のことは、地上に降りてしまうと忘れちゃうのかな。",
+          "en": "I wonder if we'll forget about this pretty planet we're gazing at from space once we go down to the surface...",
+          "tl_note": null
+        },
+        {
+          "start": "00:36.00",
+          "end": "00:48.50",
+          "speaker": "Female 4",
+          "jp": "神性と記憶を失うこと？心配ないわ。きっと、竜神の魂を受け継いだ人が、今から私たちが失う力と記憶を覚醒させてくれる。",
+          "en": "Losing our divinity and memories? Don't worry. Surely, the one who inherited the Dragon God's soul will awaken the powers and memories we're about to lose.",
+          "tl_note": null
+        },
+        {
+          "start": "00:49.00",
+          "end": "00:57.00",
+          "speaker": "Female 5",
+          "jp": "そして、私たちはガード・オブ・オーロラとして、その方にお仕えするのですね。そろそろ出発いたしましょう。",
+          "en": "And then, as the Guard of Aurora, we shall serve that person. Let us depart soon.",
+          "tl_note": null
+        }
+      ]
+    },
+    {
+      "filename": "track_18.mp3",
+      "type": "Vocal Song",
+      "notes": "Japanese anime-style vocal theme song (\"Yozora ni nagareteku...\")",
+      "lines": [
+        {
+          "start": "00:39.00",
+          "end": "00:49.50",
+          "speaker": "Female Vocalist",
+          "jp": "夜空に流れてく 星でさえ願いは叶えられない",
+          "en": "Even the stars shooting across the night sky cannot grant your wishes",
+          "tl_note": null
+        },
+        {
+          "start": "00:50.50",
+          "end": "01:02.00",
+          "speaker": "Female Vocalist",
+          "jp": "目覚めたその朝に 勇気出して空へ旅立とうよ",
+          "en": "On the morning you awaken, gather your courage and set out for the sky",
+          "tl_note": null
+        },
+        {
+          "start": "01:02.50",
+          "end": "01:13.50",
+          "speaker": "Female Vocalist",
+          "jp": "窓の外は見知らぬ世界 始まるファンタジー",
+          "en": "Outside the window lies an unknown world—a fantasy is beginning",
+          "tl_note": null
+        },
+        {
+          "start": "01:14.00",
+          "end": "01:28.50",
+          "speaker": "Female Vocalist",
+          "jp": "両手の中輝く夢 抱えたまま探しに来て この夜のどこかで君を待ってる",
+          "en": "Hold tight to the shining dream in your hands and come find me; I'm waiting for you somewhere in this night",
+          "tl_note": null
+        },
+        {
+          "start": "01:29.00",
+          "end": "01:46.50",
+          "speaker": "Female Vocalist",
+          "jp": "昨日と今日を飛び越えたら きっとすぐに辿り着ける 星の夜 見上げてる私見つけて",
+          "en": "If you leap over yesterday and today, you'll surely reach it soon; on a starry night, find me looking up at the sky",
+          "tl_note": null
+        },
+        {
+          "start": "01:51.00",
+          "end": "02:01.50",
+          "speaker": "Female Vocalist",
+          "jp": "不思議なあの声が またどこかで君を呼んでいるよ",
+          "en": "That mysterious voice is calling out to you from somewhere once again",
+          "tl_note": null
+        },
+        {
+          "start": "02:02.50",
+          "end": "02:14.00",
+          "speaker": "Female Vocalist",
+          "jp": "瞳は閉じたままで 感じられる気持ちに今気づいて",
+          "en": "Keep your eyes closed and notice the feelings you can sense right now",
+          "tl_note": null
+        },
+        {
+          "start": "02:14.50",
+          "end": "02:25.50",
+          "speaker": "Female Vocalist",
+          "jp": "眠ることを知らない風が 囁くファンタジー",
+          "en": "A wind that knows no sleep whispers a fantasy",
+          "tl_note": null
+        },
+        {
+          "start": "02:26.00",
+          "end": "02:40.50",
+          "speaker": "Female Vocalist",
+          "jp": "両手の中輝く夢 抱えたまま探しに来て この宇宙たった一人待ってる",
+          "en": "Hold tight to the shining dream in your hands and come find me; I'm waiting all alone in this universe",
+          "tl_note": null
+        },
+        {
+          "start": "02:41.00",
+          "end": "02:58.50",
+          "speaker": "Female Vocalist",
+          "jp": "昨日と今日を飛び越えたら きっとすぐに巡り会える 星の夜 呼び続ける私を見つけて",
+          "en": "If you leap over yesterday and today, we'll surely meet again soon; on a starry night, find me as I keep calling out",
+          "tl_note": null
+        },
+        {
+          "start": "03:38.50",
+          "end": "03:52.50",
+          "speaker": "Female Vocalist",
+          "jp": "両手の中輝く夢 抱えたまま探しに来て この夜のどこかで君を待ってる",
+          "en": "Hold tight to the shining dream in your hands and come find me; I'm waiting for you somewhere in this night",
+          "tl_note": null
+        },
+        {
+          "start": "03:53.00",
+          "end": "04:08.00",
+          "speaker": "Female Vocalist",
+          "jp": "両手の中輝く夢 抱えたまま探しに来て この宇宙たった一人待ってる",
+          "en": "Hold tight to the shining dream in your hands and come find me; I'm waiting all alone in this universe",
+          "tl_note": null
+        }
+      ]
+    },
+    {
+      "filename": "track_19.mp3",
+      "type": "Vocal Song (Non-Game)",
+      "notes": "Spanish acoustic/pop song (\"Yo te quiero navegando en un barquito de papel...\") — likely an accidental upload",
+      "lines": [
+        {
+          "start": "00:08.50",
+          "end": "00:15.50",
+          "speaker": "Male Vocalist",
+          "es": "Yo te quiero navegando en un barquito de papel",
+          "en": "I love you sailing in a little paper boat",
+          "tl_note": null
+        },
+        {
+          "start": "00:16.00",
+          "end": "00:22.00",
+          "speaker": "Male Vocalist",
+          "es": "en el mar que ayer te regaló la lluvia.",
+          "en": "on the sea that the rain gifted you yesterday.",
+          "tl_note": null
+        },
+        {
+          "start": "00:23.00",
+          "end": "00:30.00",
+          "speaker": "Male Vocalist",
+          "es": "Yo te quiero imaginando ser el conductor de un tren",
+          "en": "I love you imagining being the conductor of a train",
+          "tl_note": null
+        },
+        {
+          "start": "00:30.50",
+          "end": "00:38.00",
+          "speaker": "Male Vocalist",
+          "es": "recorriendo el país, del poste hasta mi casa.",
+          "en": "traveling across the country, from the lamppost to my house.",
+          "tl_note": null
+        },
+        {
+          "start": "00:43.00",
+          "end": "00:50.00",
+          "speaker": "Male Vocalist",
+          "es": "La sonrisa de un niño me importa más que la muerte, el odio, el miedo y más",
+          "en": "A child's smile matters more to me than death, hate, fear, and more",
+          "tl_note": null
+        },
+        {
+          "start": "00:50.50",
+          "end": "00:57.50",
+          "speaker": "Male Vocalist",
+          "es": "que la falta de vida que hay en tu faz, porque el mundo vive y no morirá.",
+          "en": "than the lack of life upon your face, because the world lives and will not die.",
+          "tl_note": null
+        },
+        {
+          "start": "00:57.50",
+          "end": "01:04.50",
+          "speaker": "Male Vocalist",
+          "es": "La sonrisa de un niño me importa más que la muerte, el odio, el miedo y más",
+          "en": "A child's smile matters more to me than death, hate, fear, and more",
+          "tl_note": null
+        },
+        {
+          "start": "01:05.00",
+          "end": "01:12.00",
+          "speaker": "Male Vocalist",
+          "es": "que la falta de vida que hay en tu faz, porque el mundo vive y no morirá.",
+          "en": "than the lack of life upon your face, because the world lives and will not die.",
+          "tl_note": null
+        },
+        {
+          "start": "01:12.00",
+          "end": "01:19.00",
+          "speaker": "Male Vocalist",
+          "es": "¡Vive! Que es tan solo un segundo",
+          "en": "Live! For it is just a single second",
+          "tl_note": null
+        },
+        {
+          "start": "01:19.50",
+          "end": "01:26.00",
+          "speaker": "Male Vocalist",
+          "es": "en el tiempo del mundo que nos regalarán.",
+          "en": "in the time of the world that they will gift us.",
+          "tl_note": null
+        },
+        {
+          "start": "01:26.50",
+          "end": "01:33.50",
+          "speaker": "Male Vocalist",
+          "es": "¡Y lucha! Que llegará el momento",
+          "en": "And fight! For the moment will come",
+          "tl_note": null
+        },
+        {
+          "start": "01:34.00",
+          "end": "01:40.50",
+          "speaker": "Male Vocalist",
+          "es": "y no habrás hecho nada por esta humanidad.",
+          "en": "and you will have done nothing for this humanity.",
+          "tl_note": null
+        },
+        {
+          "start": "01:41.00",
+          "end": "01:48.50",
+          "speaker": "Male Vocalist",
+          "es": "¡Oh, vive! Que es tan solo un segundo",
+          "en": "Oh, live! For it is just a single second",
+          "tl_note": null
+        },
+        {
+          "start": "01:49.00",
+          "end": "01:55.50",
+          "speaker": "Male Vocalist",
+          "es": "en el tiempo del mundo que nos regalarán.",
+          "en": "in the time of the world that they will gift us.",
+          "tl_note": null
+        },
+        {
+          "start": "01:56.00",
+          "end": "02:02.50",
+          "speaker": "Male Vocalist",
+          "es": "¡Y lucha! Que llegará el momento",
+          "en": "And fight! For the moment will come",
+          "tl_note": null
+        },
+        {
+          "start": "02:03.00",
+          "end": "02:10.00",
+          "speaker": "Male Vocalist",
+          "es": "y no habrás hecho nada por esta humanidad.",
+          "en": "and you will have done nothing for this humanity.",
+          "tl_note": null
+        },
+        {
+          "start": "02:27.50",
+          "end": "02:32.00",
+          "speaker": "Male Vocalist",
+          "es": "Pero no llores nunca más,",
+          "en": "But don't cry ever again,",
+          "tl_note": null
+        },
+        {
+          "start": "02:32.50",
+          "end": "02:36.50",
+          "speaker": "Male Vocalist",
+          "es": "pero no llores nunca más,",
+          "en": "but don't cry ever again,",
+          "tl_note": null
+        },
+        {
+          "start": "02:37.00",
+          "end": "02:41.00",
+          "speaker": "Male Vocalist",
+          "es": "pero no llores más.",
+          "en": "but don't cry anymore.",
+          "tl_note": null
+        },
+        {
+          "start": "02:43.00",
+          "end": "02:48.50",
+          "speaker": "Male Vocalist",
+          "es": "Que esto ya pasará.",
+          "en": "For this too shall pass.",
+          "tl_note": null
+        }
+      ]
+    }
+  ]
+}

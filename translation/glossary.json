@@ -1,0 +1,774 @@
+{
+  "style_rules": [
+    "Authentic 00s-fansub style: preserve Japanese honorifics (-san, -kun, -chan, -sama, -senpai, -sensei, -hakase).",
+    "Keep Japanese surname-given name order (e.g., Kotobuki Gorou, Souma Saburouta).",
+    "Do NOT localize or erase Japanese pop-culture/otaku jokes, parodies, or puns; keep them faithful and add a concise 1-2 sentence explanation in tl_note (or null when no note is needed).",
+    "Preserve <HERO> and <PAGE> tokens verbatim (exact same count as jp_clean).",
+    "Keep item/spell/location/UI names concise and punchy; dialogue/kotobuki should read like natural 00s RPG fansub prose."
+  ],
+  "core_terms": {
+    "オーロラ5人娘": "Aurora Five Maidens",
+    "オーロラ５人娘": "Aurora Five Maidens",
+    "ガード・オブ・オーロラ": "Guard of Aurora",
+    "おたく": "Otaku",
+    "オタク": "Otaku",
+    "オタクちゃん": "Otaku-chan",
+    "行き倒れのオタクちゃん": "The Collapsed Otaku-chan",
+    "熱血": "Nekketsu",
+    "ジョンジョン": "Jonjon",
+    "寿 五郎": "Kotobuki Gorou",
+    "寿五郎": "Kotobuki Gorou",
+    "ことぶきごろう": "Kotobuki Gorou",
+    "コトブキ": "Kotobuki",
+    "相馬 三郎太": "Souma Saburouta",
+    "相馬三郎太": "Souma Saburouta",
+    "光の女神マーヤ": "Maya, Goddess of Light",
+    "マーヤ": "Maya",
+    "女神様": "Goddess-sama",
+    "女神の神殿": "Temple of the Goddess",
+    "めがみのしんでん": "Temple of the Goddess",
+    "暗黒神インドラ": "Dark God Indra",
+    "インドラ": "Indra",
+    "インドラの矢": "Arrow of Indra",
+    "勇者ユイマ": "Hero Yuima",
+    "ユイマ": "Yuima",
+    "竜神": "Dragon God",
+    "四天王": "Four Heavenly Kings",
+    "聖剣": "Sacred Sword",
+    "オーロラペンダント": "Aurora Pendant",
+    "浮遊都市": "Floating City",
+    "ジュピター": "Jupiter",
+    "バルカン": "Vulcan",
+    "ネプチュン": "Neptune",
+    "ネプチューン": "Neptune",
+    "ヘリオス": "Helios",
+    "電送センター": "Teleportation Center",
+    "電脳クリニック": "Cyber Clinic",
+    "パラノイア": "Paranoia",
+    "合成生命体": "Synthetic Lifeform",
+    "黄金のディスク": "Golden Disc",
+    "おたくの記録": "Otaku's Log",
+    "おたくの星座": "Otaku no Seiza",
+    "マカオ": "Macao",
+    "ユン": "Yun",
+    "ラカン": "Lakan",
+    "サラ": "Sara",
+    "テカビタD": "Tekavita D",
+    "レゲイン": "Regain",
+    "かいふくざい": "Recovery Potion",
+    "おじいさん": "Old Man",
+    "おばあさん": "Old Woman",
+    "おにいさん": "Young Man",
+    "おねえさん": "Young Woman",
+    "おとこのこ": "Boy",
+    "おんなのこ": "Girl",
+    "おやじ": "Old Guy",
+    "店員": "Clerk",
+    "博士": "Hakase"
+  },
+  "top_speakers": [
+    {
+      "jp": "おたく",
+      "count": 169,
+      "en": "Otaku"
+    },
+    {
+      "jp": "熱血",
+      "count": 63,
+      "en": "Nekketsu"
+    },
+    {
+      "jp": "女の子",
+      "count": 60,
+      "en": null
+    },
+    {
+      "jp": "お客さん",
+      "count": 42,
+      "en": null
+    },
+    {
+      "jp": "踊る女",
+      "count": 34,
+      "en": null
+    },
+    {
+      "jp": "マカオ",
+      "count": 33,
+      "en": "Macao"
+    },
+    {
+      "jp": "マネージャ1号",
+      "count": 33,
+      "en": null
+    },
+    {
+      "jp": "受付嬢",
+      "count": 27,
+      "en": null
+    },
+    {
+      "jp": "バーテン",
+      "count": 25,
+      "en": null
+    },
+    {
+      "jp": "マネージャ2号",
+      "count": 25,
+      "en": null
+    },
+    {
+      "jp": "タカビー女",
+      "count": 24,
+      "en": null
+    },
+    {
+      "jp": "ジョンジョン",
+      "count": 23,
+      "en": "Jonjon"
+    },
+    {
+      "jp": "ヤン",
+      "count": 20,
+      "en": null
+    },
+    {
+      "jp": "フロント",
+      "count": 17,
+      "en": null
+    },
+    {
+      "jp": "兵士",
+      "count": 16,
+      "en": null
+    },
+    {
+      "jp": "マネージャ3号",
+      "count": 12,
+      "en": null
+    },
+    {
+      "jp": "ラカンの男",
+      "count": 12,
+      "en": null
+    },
+    {
+      "jp": "寿 五郎",
+      "count": 11,
+      "en": "Kotobuki Gorou"
+    },
+    {
+      "jp": "ユン",
+      "count": 10,
+      "en": "Yun"
+    },
+    {
+      "jp": "黒服",
+      "count": 10,
+      "en": null
+    },
+    {
+      "jp": "ブティック店員",
+      "count": 9,
+      "en": null
+    },
+    {
+      "jp": "丸見え女",
+      "count": 8,
+      "en": null
+    },
+    {
+      "jp": "花屋の店員",
+      "count": 7,
+      "en": null
+    },
+    {
+      "jp": "店員",
+      "count": 7,
+      "en": "Clerk"
+    },
+    {
+      "jp": "女性客",
+      "count": 6,
+      "en": null
+    },
+    {
+      "jp": "女医",
+      "count": 6,
+      "en": null
+    },
+    {
+      "jp": "骨とう品屋の店長",
+      "count": 6,
+      "en": null
+    },
+    {
+      "jp": "交換所",
+      "count": 6,
+      "en": null
+    },
+    {
+      "jp": "男の子",
+      "count": 6,
+      "en": null
+    },
+    {
+      "jp": "受付",
+      "count": 6,
+      "en": null
+    },
+    {
+      "jp": "ナーガ",
+      "count": 6,
+      "en": null
+    },
+    {
+      "jp": "祭司長",
+      "count": 6,
+      "en": null
+    },
+    {
+      "jp": "サケベ博士",
+      "count": 6,
+      "en": null
+    },
+    {
+      "jp": "リン",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "ドラッグストア店員",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "ディーラー",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "宿泊客",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "あやしい女",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "制作室の女",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "門番",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "エリス",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "トーマス所長",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "場内アナウンス",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "ブリトラ",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "シルビア",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "祭司",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "サイモン",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "ブラフマー",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "ラカン",
+      "count": 5,
+      "en": "Lakan"
+    },
+    {
+      "jp": "アスラ",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "おじいさん",
+      "count": 4,
+      "en": "Old Man"
+    },
+    {
+      "jp": "おばあちゃん",
+      "count": 4,
+      "en": null
+    },
+    {
+      "jp": "ルン",
+      "count": 4,
+      "en": null
+    },
+    {
+      "jp": "ミン",
+      "count": 4,
+      "en": null
+    },
+    {
+      "jp": "タカビーな女の子",
+      "count": 4,
+      "en": null
+    },
+    {
+      "jp": "スケベ博士",
+      "count": 4,
+      "en": null
+    },
+    {
+      "jp": "踊ってる女",
+      "count": 4,
+      "en": null
+    },
+    {
+      "jp": "タカビー",
+      "count": 4,
+      "en": null
+    },
+    {
+      "jp": "給仕のフィル",
+      "count": 4,
+      "en": null
+    },
+    {
+      "jp": "未来戦士ロボ",
+      "count": 4,
+      "en": null
+    }
+  ],
+  "top_bracketed_terms": [
+    {
+      "jp": "切り裂き魔",
+      "count": 43,
+      "en": null
+    },
+    {
+      "jp": "ブリトラ",
+      "count": 41,
+      "en": null
+    },
+    {
+      "jp": "フレディ3兄弟",
+      "count": 39,
+      "en": null
+    },
+    {
+      "jp": "ナーガ",
+      "count": 39,
+      "en": null
+    },
+    {
+      "jp": "聖剣",
+      "count": 35,
+      "en": "Sacred Sword"
+    },
+    {
+      "jp": "ユン",
+      "count": 26,
+      "en": "Yun"
+    },
+    {
+      "jp": "ヤン",
+      "count": 24,
+      "en": null
+    },
+    {
+      "jp": "ユイマ",
+      "count": 24,
+      "en": "Yuima"
+    },
+    {
+      "jp": "ルン",
+      "count": 20,
+      "en": null
+    },
+    {
+      "jp": "黒い珠",
+      "count": 20,
+      "en": null
+    },
+    {
+      "jp": "白い珠",
+      "count": 19,
+      "en": null
+    },
+    {
+      "jp": "キングス",
+      "count": 17,
+      "en": null
+    },
+    {
+      "jp": "ミン",
+      "count": 15,
+      "en": null
+    },
+    {
+      "jp": "浮遊都市",
+      "count": 14,
+      "en": "Floating City"
+    },
+    {
+      "jp": "骨とう品屋",
+      "count": 14,
+      "en": null
+    },
+    {
+      "jp": "電送センター",
+      "count": 13,
+      "en": "Teleportation Center"
+    },
+    {
+      "jp": "ジョンジョン",
+      "count": 13,
+      "en": "Jonjon"
+    },
+    {
+      "jp": "花屋さん",
+      "count": 13,
+      "en": null
+    },
+    {
+      "jp": "ピーピング女史",
+      "count": 11,
+      "en": null
+    },
+    {
+      "jp": "ブラフマー",
+      "count": 11,
+      "en": null
+    },
+    {
+      "jp": "オーロラ5人娘",
+      "count": 10,
+      "en": "Aurora Five Maidens"
+    },
+    {
+      "jp": "地上",
+      "count": 9,
+      "en": null
+    },
+    {
+      "jp": "ビル爆弾",
+      "count": 9,
+      "en": null
+    },
+    {
+      "jp": "輝くダイヤ",
+      "count": 9,
+      "en": null
+    },
+    {
+      "jp": "暗黒神",
+      "count": 9,
+      "en": null
+    },
+    {
+      "jp": "スケベ博士",
+      "count": 9,
+      "en": null
+    },
+    {
+      "jp": "トゥイラネア地方",
+      "count": 9,
+      "en": null
+    },
+    {
+      "jp": "アスラ",
+      "count": 9,
+      "en": null
+    },
+    {
+      "jp": "合成生命体",
+      "count": 8,
+      "en": "Synthetic Lifeform"
+    },
+    {
+      "jp": "パラノイア",
+      "count": 8,
+      "en": "Paranoia"
+    },
+    {
+      "jp": "ヤンのディスコ",
+      "count": 8,
+      "en": null
+    },
+    {
+      "jp": "優しさ",
+      "count": 8,
+      "en": null
+    },
+    {
+      "jp": "フォースジェム",
+      "count": 8,
+      "en": null
+    },
+    {
+      "jp": "情報",
+      "count": 8,
+      "en": null
+    },
+    {
+      "jp": "サウンドバトル",
+      "count": 8,
+      "en": null
+    },
+    {
+      "jp": "シールド発生装置",
+      "count": 8,
+      "en": null
+    },
+    {
+      "jp": "カギ",
+      "count": 8,
+      "en": null
+    },
+    {
+      "jp": "タイマー",
+      "count": 7,
+      "en": null
+    },
+    {
+      "jp": "グランデリア地方",
+      "count": 7,
+      "en": null
+    },
+    {
+      "jp": "ライブハウス",
+      "count": 7,
+      "en": null
+    },
+    {
+      "jp": "魔術",
+      "count": 7,
+      "en": null
+    },
+    {
+      "jp": "リン",
+      "count": 7,
+      "en": null
+    },
+    {
+      "jp": "ラカン",
+      "count": 7,
+      "en": "Lakan"
+    },
+    {
+      "jp": "ドメスティック・シティ",
+      "count": 7,
+      "en": null
+    },
+    {
+      "jp": "メトロ",
+      "count": 6,
+      "en": null
+    },
+    {
+      "jp": "巨大ビル",
+      "count": 6,
+      "en": null
+    },
+    {
+      "jp": "プランゾ",
+      "count": 6,
+      "en": null
+    },
+    {
+      "jp": "混沌",
+      "count": 6,
+      "en": null
+    },
+    {
+      "jp": "インドラ",
+      "count": 6,
+      "en": "Indra"
+    },
+    {
+      "jp": "熱血",
+      "count": 6,
+      "en": "Nekketsu"
+    },
+    {
+      "jp": "ケイブ",
+      "count": 6,
+      "en": null
+    },
+    {
+      "jp": "ポルノ写真",
+      "count": 6,
+      "en": null
+    },
+    {
+      "jp": "黄金のディスク",
+      "count": 5,
+      "en": "Golden Disc"
+    },
+    {
+      "jp": "水晶のバラ",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "浮遊都市ネプチュン",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "意識",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "バーレニア地方",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "入場券",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "補助券",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "真実の鏡",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "IDカード",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "サケベ博士",
+      "count": 5,
+      "en": null
+    },
+    {
+      "jp": "レシピ",
+      "count": 4,
+      "en": null
+    },
+    {
+      "jp": "魔法陣",
+      "count": 4,
+      "en": null
+    },
+    {
+      "jp": "フォースネックレス",
+      "count": 4,
+      "en": null
+    },
+    {
+      "jp": "ディスコ",
+      "count": 4,
+      "en": null
+    },
+    {
+      "jp": "オイル",
+      "count": 4,
+      "en": null
+    },
+    {
+      "jp": "クィーン",
+      "count": 4,
+      "en": null
+    },
+    {
+      "jp": "エムザ",
+      "count": 4,
+      "en": null
+    },
+    {
+      "jp": "アモドール",
+      "count": 4,
+      "en": null
+    },
+    {
+      "jp": "聖なる剣",
+      "count": 4,
+      "en": null
+    },
+    {
+      "jp": "あかし",
+      "count": 4,
+      "en": null
+    },
+    {
+      "jp": "珠",
+      "count": 4,
+      "en": null
+    },
+    {
+      "jp": "浮遊都市バルカン",
+      "count": 3,
+      "en": null
+    },
+    {
+      "jp": "情報５",
+      "count": 3,
+      "en": null
+    },
+    {
+      "jp": "浮遊都市ビーナス",
+      "count": 3,
+      "en": null
+    },
+    {
+      "jp": "マカオ",
+      "count": 3,
+      "en": "Macao"
+    },
+    {
+      "jp": "セレーネ",
+      "count": 3,
+      "en": null
+    },
+    {
+      "jp": "塔",
+      "count": 3,
+      "en": null
+    },
+    {
+      "jp": "銃器類",
+      "count": 3,
+      "en": null
+    }
+  ],
+  "cutscene_reference_count": 0
+}
