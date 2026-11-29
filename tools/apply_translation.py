@@ -233,8 +233,8 @@ def snap_occurrence_span(
         pref_str = chunk[:pfx].decode("ascii", "replace")
         nxt = chunk[pfx]
         if nxt in (0x7B, 0x08) or nxt >= 0x81:
-            has_sym = any(c in '"#$%&\'()*+,-./:;<=>?@[\\]^_`' for c in pref_str)
-            is_coord = has_sym or (category == "locations" and len(pref_str) == 1 and pref_str not in "1234567890")
+            has_sym = any(c in '!"#$%&\'()*+,-./:;<=>?@[\\]^_`' for c in pref_str)
+            is_coord = has_sym or (category == "locations" and len(pref_str) == 1)
             if is_coord:
                 foff += pfx
                 raw_len -= pfx
