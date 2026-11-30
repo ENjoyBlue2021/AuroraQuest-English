@@ -659,6 +659,33 @@ def patch_casino_overlay(orig: bytearray | bytes, buf: bytearray) -> tuple[int, 
 
     assert cur <= pool_end, f"Casino strings overflow: 0x{cur:06X} > 0x{pool_end:06X}"
     buf[cur:pool_end] = b"\x00" * (pool_end - cur)
+
+    # 1c. Restore Bank 0x78 (+$10 English text engine + DTE table) on casino exit
+    assert orig[0x8D1293:0x8D1297] == bytes.fromhex("68534060"), (
+        f"Unexpected casino exit epilogue: {orig[0x8D1293:0x8D1297].hex()}"
+    )
+    buf[0x8D1293:0x8D1297] = bytes.fromhex("4c0080ea")  # JMP $8000; NOP
+
+    casino_exit_restore = bytes.fromhex(
+        "685340"          # PLA; TAM #$40
+        "a90085fc"        # LDA #$00; STA $FC (CL)
+        "a90985fd"        # LDA #$09; STA $FD (CH)
+        "a9ae85fe"        # LDA #$AE; STA $FE (DL -> sector 2478)
+        "a90485ff"        # LDA #$04; STA $FF (DH = $04 bank mode)
+        "a90485f8"        # LDA #$04; STA $F8 (AL = 4 sectors = 8KB)
+        "ad5a2885fa"      # LDA $285A; STA $FA (BL = Bank 0x78)
+        "2009e0"          # JSR $E009 (CD_READ)
+        "0900d0e0"        # ORA #$00; BNE $8003 (retry)
+        "a9ff8d6131"      # LDA #$FF; STA $3161 (invalidate cached casino overlay)
+        "8d6231"          # STA $3162 (clear active event overlay so $4DEE doesn't clobber $3165)
+        "8d5f31"          # STA $315F (invalidate cached battle overlay)
+        "60"              # RTS
+    )
+    assert all(b == 0xFF for b in orig[0x8D3000 : 0x8D3000 + len(casino_exit_restore)]), (
+        "Casino Bank 0x76 $8000 cave not 0xFF!"
+    )
+    buf[0x8D3000 : 0x8D3000 + len(casino_exit_restore)] = casino_exit_restore
+
     return 1 + len(ptr_entries) + len(imm_entries), cur - pool_start
 
 
