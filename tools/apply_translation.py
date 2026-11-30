@@ -48,10 +48,13 @@ SKIP_IDS = {
     "SYS_0261", "SYS_0273", "SYS_0279", "SYS_0283", "SYS_0286", "SYS_0292",
     "SYS_0293", "SYS_0321",
     "LOC_0098", "LOC_0132", "LOC_0169", "LOC_0190", "LOC_0256",
+    "LOC_0253", "BTL_0035", "BTL_0039", "BTL_0050", "BTL_0146", "BTL_0173",
 }
 
 
 def is_valid_entry(e: dict[str, Any]) -> bool:
+    if e["id"] in SKIP_IDS:
+        return False
     if any(o["sector"] in (0, 1) for o in e["occurrences"]):
         return False
     en = e["en"]
@@ -61,7 +64,7 @@ def is_valid_entry(e: dict[str, Any]) -> bool:
         jp = e["jp_clean"].replace("<HERO>", "").replace("<PAGE>", "")
         if en in ("---", "...") and "..." not in jp and "…" not in jp and "・" not in jp:
             return False
-        if any(c in jp for c in "`~|\\^_<>@{}") or e["id"] in SKIP_IDS:
+        if any(c in jp for c in "`~|\\^_<>@{}"):
             return False
     return True
 
@@ -238,6 +241,15 @@ def snap_occurrence_span(
             if is_coord:
                 foff += pfx
                 raw_len -= pfx
+
+    if category == "locations":
+        chunk = data[foff : foff + raw_len]
+        if len(chunk) >= 3 and not (0x81 <= chunk[0] <= 0x9F) and chunk[0] != 0x7B:
+            for k in range(1, len(chunk) - 1):
+                if (0x81 <= chunk[k] <= 0x9F) and (0xD7 <= chunk[k - 1] <= 0xDF):
+                    foff += k
+                    raw_len -= k
+                    break
 
     return foff, raw_len, False
 
@@ -1043,43 +1055,44 @@ def main() -> None:
             allocator.add_btl_fb_subpool(s_off, e_off)
 
     # Pass 1: In-place writes & subpool registration (never clobbered in Pass 2!)
-    for e, encoded, snapped_list in zip(non_spell, work_streams, snapped_occs_per_entry):
+    for e, encoded, raw_en, snapped_list in zip(non_spell, work_streams, pre_dte_streams, snapped_occs_per_entry):
         overflow_occs: list[tuple[int, int, bytes]] = []
         for foff, rlen in snapped_list:
             sec = foff // SEC_SIZE
             jbra = detect_jsr_bra(orig, foff, rlen)
-            if len(encoded) <= rlen:
+            in_place_bytes = raw_en if (e["category"] == "locations" and len(raw_en) <= rlen) else encoded
+            if len(in_place_bytes) <= rlen:
                 if jbra is not None and (10 <= sec <= 45 or sec in (2478, 2479, 2480, 2481, 7682, 7683, 7684, 7685)):
                     tail_orig, tgt_off = jbra
-                    used = len(encoded) + len(tail_orig)
-                    buf[foff : tgt_off] = encoded + tail_orig + b"\xff" * (tgt_off - foff - used)
+                    used = len(in_place_bytes) + len(tail_orig)
+                    buf[foff : tgt_off] = in_place_bytes + tail_orig + b"\xff" * (tgt_off - foff - used)
                     donate_bra_slack(sec, foff + used, tgt_off - 1)
                 elif (
                     10 <= sec <= 45
                     and e["category"] == "system_ui"
                     and orig[foff + rlen] == 0x00
-                    and rlen - (len(encoded) + 1) >= 6
+                    and rlen - (len(in_place_bytes) + 1) >= 6
                     and foff >= 11
                     and (
                         (orig[foff - 3 : foff] == b"\x0c\x00\x00" and orig[foff - 6] == 0x00)
                         or (orig[foff - 1] == 0x00 and orig[foff - 4] == 0x00 and orig[foff - 9] <= 0x0F and 1 <= orig[foff - 8] <= 0x1E)
                     )
                 ):
-                    buf[foff : foff + rlen] = encoded + b"\x0b" + b"\x7d" * (rlen - len(encoded) - 1)
+                    buf[foff : foff + rlen] = in_place_bytes + b"\x0b" + b"\x7d" * (rlen - len(in_place_bytes) - 1)
                     bidx = (sec - 2) // 4
                     pmode = BANK_IDX_TO_MODE.get(bidx)
                     if pmode is not None:
-                        allocator.add_perm_subpool(pmode, (2 + 4 * bidx) * SEC_SIZE, foff + len(encoded) + 1, foff + rlen - 1)
+                        allocator.add_perm_subpool(pmode, (2 + 4 * bidx) * SEC_SIZE, foff + len(in_place_bytes) + 1, foff + rlen - 1)
                 elif (
                     e["category"] == "dialogue"
                     and orig[foff + rlen] == 0x00
-                    and rlen - (len(encoded) + 1) >= 6
+                    and rlen - (len(in_place_bytes) + 1) >= 6
                     and not any(foff < t < foff + rlen for t in dlg_ptr_targets.get(e["block"], set()))
                 ):
-                    buf[foff : foff + rlen] = encoded + b"\x0b" + b"\x7d" * (rlen - len(encoded) - 1)
-                    allocator.add_dlg_subpool(e["block"], foff + len(encoded) + 1, foff + rlen - 1)
+                    buf[foff : foff + rlen] = in_place_bytes + b"\x0b" + b"\x7d" * (rlen - len(in_place_bytes) - 1)
+                    allocator.add_dlg_subpool(e["block"], foff + len(in_place_bytes) + 1, foff + rlen - 1)
                 else:
-                    buf[foff : foff + rlen] = encoded + b"\x7d" * (rlen - len(encoded))
+                    buf[foff : foff + rlen] = in_place_bytes + b"\x7d" * (rlen - len(in_place_bytes))
                 stats["in_place"] += 1
             elif rlen < 4:
                 buf[foff : foff + rlen] = encoded[:rlen]
