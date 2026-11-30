@@ -2,7 +2,7 @@
   "game": "Aurora Quest: Otaku no Seiza in Another World",
   "source": "work/track02_data.bin",
   "stats": {
-    "total_entries": 3089,
+    "total_entries": 3092,
     "by_category": {
       "items_equips": 254,
       "spells": 5,
@@ -10,7 +10,7 @@
       "locations": 260,
       "enemies_and_battle": 400,
       "kotobuki": 414,
-      "dialogue": 1406
+      "dialogue": 1409
     }
   },
   "entries": [
@@ -107519,6 +107519,77 @@
           "ptr_offsets": [
             4118085
           ]
+        }
+      ]
+    },
+    {
+      "id": "DLG_1769",
+      "category": "dialogue",
+      "block": "S01954..S01961",
+      "speaker_jp": "門番",
+      "speaker_en": "Gatekeeper",
+      "jp_clean": "門番\n「ここは 本物の 男性しか\n 入れません」",
+      "jp_raw_hex": "96e594d40da2babaca20967b95a8c920926a90abbcb60d2093fcdacfbedda3",
+      "icon_prefix_hex": "",
+      "terminator_hex": "00",
+      "raw_byte_len": 31,
+      "fixed_max_bytes": null,
+      "en": "Only real men may enter here.",
+      "tl_note": "",
+      "status": "translated",
+      "occurrences": [
+        {
+          "sector": 1955,
+          "file_offset": 4005613,
+          "ptr_offsets": [
+            4003232
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DLG_1770",
+      "category": "dialogue",
+      "block": "S02002..S02009",
+      "speaker_jp": "ポリィ",
+      "speaker_en": "Polly",
+      "jp_clean": "ポリィ\n「『ロクト=マーディス』の\n 人たちが 避難してきました」",
+      "jp_raw_hex": "7bcedfd8a80da28177dbb8c43dcfb0c3dea8bd81787dc90d20906cc0c1b6de2094f093efbcc3b7cfbcc0a3",
+      "icon_prefix_hex": "",
+      "terminator_hex": "00",
+      "raw_byte_len": 43,
+      "fixed_max_bytes": null,
+      "en": "Polly\n\"The people of 'Rokto-Mardis'\nhave evacuated here.\"",
+      "tl_note": "",
+      "status": "translated",
+      "occurrences": [
+        {
+          "sector": 2004,
+          "file_offset": 4104738,
+          "ptr_offsets": []
+        }
+      ]
+    },
+    {
+      "id": "DLG_1771",
+      "category": "dialogue",
+      "block": "S02002..S02009",
+      "speaker_jp": "レイチル",
+      "speaker_en": "Rachel",
+      "jp_clean": "レイチル\n「『ロクト=マーディス』の\n 祭司長さま が\n 人々を 避難させたのです」",
+      "jp_raw_hex": "7bdab2c1d90da28177dbb8c43dcfb0c3dea8bd81787dc90d208dd58e6992b7bbcf20b6de0d20906c8158a62094f093efbbbec0c9c3debda3",
+      "icon_prefix_hex": "",
+      "terminator_hex": "00",
+      "raw_byte_len": 56,
+      "fixed_max_bytes": null,
+      "en": "Rachel\n\"The High Priest of 'Rokto-Mardis'\nevacuated the people.\"",
+      "tl_note": "",
+      "status": "translated",
+      "occurrences": [
+        {
+          "sector": 2004,
+          "file_offset": 4104907,
+          "ptr_offsets": []
         }
       ]
     }
