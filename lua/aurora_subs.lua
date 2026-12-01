@@ -205,85 +205,82 @@ local GAMEPLAY_TL = {
   [8] = "Portmanteau of 'nostalgia' and 'jijii' (old man/geezer).", -- BTL_0032
   [9] = "Parody of Ultraman's iconic battle cry 'Shuwatch!' / 'Shuwah!'.", -- BTL_0033
   [10] = "Parody of the classic 1963 cyborg anime/manga hero '8 Man' (Eitoman) combined with 'himan' (obesity).", -- BTL_0034
-  [11] = "Source string in the ROM extraction appears garbled/corrupted.", -- BTL_0035
-  [12] = "Source string in the ROM extraction appears garbled/corrupted.", -- BTL_0039
-  [13] = "Portmanteau of 'kawaii' (cute) and 'inu' (dog).", -- BTL_0040
-  [14] = "Parody of Dragon Quest's 'Hagure Metal' (Metal Babble / Liquid Metal Slime) combined with 'inu' (dog).", -- BTL_0042
-  [15] = "Parody of Dragon Quest's 'Hoimi Slime' (Healslime) combined with 'inu' (dog).", -- BTL_0044
-  [16] = "Source string in the ROM extraction appears garbled/corrupted.", -- BTL_0050
-  [17] = "Parody of 'Gojira' (Godzilla), replacing 'Go-' with 'kochi-' ('this way').", -- BTL_0056
-  [18] = "Parody of the kaiju 'Red King' from the Ultraman series.", -- BTL_0058
-  [19] = "Direct reference to Masuo Fuguta from the classic anime/manga 'Sazae-san'.", -- BTL_0060
-  [20] = "Parody of Ultra Seven (Ultraseven) sporting a mohawk.", -- BTL_0061
-  [21] = "Wordplay combining \"monosugoi\" (tremendous) and \"koi\" (carp).", -- BTL_0069
-  [22] = "Parody of the 1973 frog anime \"Kerokko Demetan,\" turned into an alien (-seijin).", -- BTL_0081
-  [23] = "Pun on \"Daimajin\" (Great Demon God) and \"himajin\" (idle person/slacker).", -- BTL_0084
-  [24] = "Pairs with Kochira (\"here\") as \"there,\" parodying Gojira (Godzilla).", -- BTL_0086
-  [25] = "Parody of Dragon Quest's Dragon Slime, swapping \"-mu\" for \"-nu\" (from \"inu,\" dog).", -- BTL_0088
-  [26] = "Parody of classic yokai like Hitotsume-kozou (One-Eyed Kid) and Mitsume-kozou (Three-Eyed Kid).", -- BTL_0094
-  [27] = "Combines \"geba\" (from German \"Gewalt,\" slang for radical student protest) with \"nyudo\" (a bald monk yokai).", -- BTL_0095
-  [28] = "A classic Japanese yokai that resembles a crying baby with an old man's face and turns heavy as stone when picked up.", -- BTL_0096
-  [29] = "Kaiju-style name derived from \"tako\" (octopus).", -- BTL_0100
-  [30] = "Parody of the giant turtle kaiju Gamera.", -- BTL_0101
-  [31] = "Parody of Dragon Quest's Healslime (Behoimi Slime).", -- BTL_0102
-  [32] = "Combines a traditional comedic \"hyottoko\" mask with \"No. 2\" (2-gou), echoing tokusatsu heroes like Kamen Rider No. 2.", -- BTL_0116
-  [33] = "Combines \"baka\" (idiot) with \"-maro,\" an archaic suffix associated with court nobles.", -- BTL_0120
-  [34] = "Parody combining Elvis Presley with a samurai.", -- BTL_0121
-  [35] = "A small abalone shellfish, also playing on 'bushi' (samurai/warrior).", -- BTL_0122
-  [36] = "Portmanteau of 'tako' (octopus) and Mazinger/super robot naming conventions.", -- BTL_0128
-  [37] = "Binbogami, a traditional Japanese spirit that brings poverty and misfortune.", -- BTL_0130
-  [38] = "Pun combining Beelzebub with 'baby'.", -- BTL_0150
-  [39] = "'Serakon' is 90s otaku slang short for 'sailor-fuku complex' (an obsession with schoolgirl sailor uniforms).", -- BTL_0226
-  [40] = "\"Bodycon\" (body-conscious) refers to the tight, form-fitting clubwear popular in early-1990s Japan.", -- DLG_0009
-  [41] = "Parody of Dekavita C, a popular Japanese vitamin energy drink.", -- DLG_0042
-  [42] = "Parody of Regain, a famous Japanese energy drink known for its late-80s/early-90s commercials.", -- DLG_0043
-  [43] = "\"Takabii\" is early-90s Japanese slang short for takabisha (haughty/snobby).", -- DLG_0059
-  [44] = "Pun on \"nozoki\" (peeping) and \"kii\" (key), forming \"Nozoki-key.\"", -- DLG_0133
-  [45] = "'Ikashichau' ('groovy/far out') is dated Showa-era slang, prompting the party's aside.", -- DLG_0254
-  [46] = "Parody of Hyuma Hoshi's 'Major League Training Cast' (Dai League Ball Yosei Gips) from the classic baseball manga/anime Kyojin no Hoshi (Star of the Giants).", -- DLG_0271
-  [47] = "\"Bodycon\" (body-conscious) refers to the tight-fitting clubwear popular in early-90s Japanese bubble-era discos like Juliana's Tokyo.", -- DLG_0291
-  [48] = "\"High-leg\" (hairegu) refers to the high-cut leotards or swimsuits popular in early-90s Japan.", -- DLG_0303
-  [49] = "An \"Amanojaku\" is a Japanese yokai known for being contrary; here she jokes that someone who says \"no\" to every question must be an alien from Planet Amanojaku.", -- DLG_0319
-  [50] = "Kamaitachi (sickle weasel) is a Japanese yokai that rides whirlwinds and inflicts painless, razor-sharp cuts on passersby.", -- DLG_0339
-  [51] = "In Japanese slang, 'springtime' (haru) is associated with weirdos and eccentrics coming out of the woodwork.", -- DLG_0347
-  [52] = "Nosebleeds (hanaji) are a classic anime/manga trope indicating intense sexual arousal or excitement.", -- DLG_0354
-  [53] = "Kamaitachi ('sickle weasel') is a Japanese yokai said to ride whirlwinds and inflict sharp, painless cuts, traditionally used to explain sudden vacuum-like wind gusts.", -- DLG_0404
-  [54] = "Parody of Queen frontman Freddie Mercury; the town itself is named \"Queen.\"", -- DLG_0477
-  [55] = "The Freddie 3 Brothers are a parody of Freddie Mercury, frontman of the rock band Queen (matching the nearby town of Queen).", -- DLG_0531
-  [56] = "\"Freddie Three Brothers\" (フレディ3兄弟) is a parody of Freddie Mercury, fitting the music and live-house theme of the area.", -- DLG_0577
-  [57] = "\"PV\" stands for Promotional Video, the common Japanese music industry term for a music video.", -- DLG_0592
-  [58] = "References 'otachidai' (raised dance platforms) made famous by Japanese bubble-era discos like Juliana's Tokyo.", -- DLG_0658
-  [59] = "'Apoleon' is a parody of Napoleon cognac/brandy, a famous luxury status liquor in Japan.", -- DLG_0674
-  [60] = "Parody of the famous catchphrase 'Itsumo yori ooku mawashite orimasu!' by the traditional Japanese umbrella-spinning acrobat duo Ebi-ichi Somegorou & Somemaru.", -- DLG_0697
-  [61] = "The keys (I, Ro, Ha, Ni) follow the traditional Japanese Iroha ordering, equivalent to A, B, C, D.", -- DLG_0923
-  [62] = "Murasama Blade is a play on the famed Muramasa swordsmiths.", -- DLG_1074
-  [63] = "A parody of Indiana Jones.", -- DLG_1089
-  [64] = "References \"Donna Donna,\" the folk song about a calf being led to slaughter.", -- DLG_1109
-  [65] = "A play on the Japanese children's magic incantation \"Chichin Pui Pui\" (akin to \"abracadabra\"), replacing \"Pui\" with \"Bui.\"", -- DLG_1116
-  [66] = "\"Correction\" (shuusei) is a classic nod to Mobile Suit Zeta Gundam, where officers frequently beat subordinates to \"correct\" their attitude.", -- DLG_1288
-  [67] = "Parody of 'Masamune Blade' (swapping 'ma' and 'sa').", -- DLG_1330
-  [68] = "'Sakebe' (from sakebu, 'to shout') is a pun on his cousin 'Sukebe-hakase' (sukebe, 'pervert').", -- DLG_1337
-  [69] = "Reference to Robert Woodhead, co-creator of the Wizardry RPG series, where Ninjas are feared as ruthless killing machines.", -- DLG_1377
-  [70] = "Parody of Napoleon cognac, a classic high-end brandy in Japan.", -- DLG_1427
-  [71] = "Fundoshi is a traditional Japanese men's loincloth.", -- DLG_1428
-  [72] = "Pun on 'tondemonai' (outrageous) and 'tonde kita' (flew/warped here).", -- DLG_1438
-  [73] = "Uses the Japanese slang term 'okama' (effeminate/queer man), reflecting 1990s Japanese pop-culture tropes.", -- DLG_1459
-  [74] = "Pun on Napoleon brandy/cognac and Apollo/Apollyon.", -- DLG_1482
-  [75] = "Fundoshi is a traditional Japanese loincloth.", -- DLG_1495
-  [76] = "'Yamaba' parodies Yamaha Music School, and 'High-EL' parodies Yamaha's Electone (EL) electronic organ.", -- DLG_1504
-  [77] = "'Zamasu' and 'zansu' are affected comedic verbal tics, famously associated with Iyami from Osomatsu-kun and upper-class/snobby caricatures.", -- DLG_1507
-  [78] = "\"Freddie Three Brothers\" (Furedi 3-kyoudai) is a parody of Queen's Freddie Mercury, fitting the live-house and music theme of the area.", -- DLG_1530
-  [79] = "In Japanese, Jonjon mishears 'otenami haiken' ('let's see your skill') as 'otenami haireken', prompting the woman to call her a 'sukapontan' (blockhead).", -- DLG_1614
-  [80] = "\"Gachoon!\" is a classic slapstick catchphrase by Japanese comedian Kei Tani (of the Crazy Cats) from the 1960s.", -- DLG_1658
-  [81] = "\"Shuusei\" (\"correction\") is a famous Mobile Suit Zeta Gundam reference for beating someone up to straighten them out.", -- DLG_1666
-  [82] = "In Japan, the Green Cross (Midori no Juuji) is the standard industrial safety symbol printed on construction hard hats.", -- DLG_1698
-  [83] = "Kamaitachi ('sickle weasel') is a Japanese folklore phenomenon where sudden whirlwind vacuums inflict sharp cuts. Nishikigoi are ornamental koi carp.", -- KTB_0088
-  [84] = "Kamaitachi is a Japanese folkloric and meteorological term for mysterious razor-like cuts caused by sudden wind vortices and vacuum pockets.", -- KTB_0118
-  [85] = "\"Sukebe\" means \"perverted/lecherous\" in Japanese, paired here as a gag name with Sakebe-hakase (\"sakebe\" = \"scream\").", -- KTB_0128
-  [86] = "\"Otakky\" (オタッキー) is 90s Japanese slang meaning \"otaku-like\" or \"geeky.\"", -- KTB_0161
-  [87] = "'Hinomaru' refers to the Japanese sun-disc flag, acting as a stand-in for Japan, while 'Title Corp.' is a playful pun on real-world manufacturer/game-company naming.", -- KTB_0259
-  [88] = "\"Hinomaru\" (lit. \"sun disc\") is the name of the Japanese flag, making the Hinomaru Nation a stand-in for Japan.", -- KTB_0331
-  [89] = "Reference to the \"Old Ones\" and the Antarctic geometric ruins from H.P. Lovecraft's Cthulhu Mythos (At the Mountains of Madness).", -- KTB_0397
+  [11] = "Portmanteau of 'kawaii' (cute) and 'inu' (dog).", -- BTL_0040
+  [12] = "Parody of Dragon Quest's 'Hagure Metal' (Metal Babble / Liquid Metal Slime) combined with 'inu' (dog).", -- BTL_0042
+  [13] = "Parody of Dragon Quest's 'Hoimi Slime' (Healslime) combined with 'inu' (dog).", -- BTL_0044
+  [14] = "Parody of 'Gojira' (Godzilla), replacing 'Go-' with 'kochi-' ('this way').", -- BTL_0056
+  [15] = "Parody of the kaiju 'Red King' from the Ultraman series.", -- BTL_0058
+  [16] = "Direct reference to Masuo Fuguta from the classic anime/manga 'Sazae-san'.", -- BTL_0060
+  [17] = "Parody of Ultra Seven (Ultraseven) sporting a mohawk.", -- BTL_0061
+  [18] = "Wordplay combining \"monosugoi\" (tremendous) and \"koi\" (carp).", -- BTL_0069
+  [19] = "Parody of the 1973 frog anime \"Kerokko Demetan,\" turned into an alien (-seijin).", -- BTL_0081
+  [20] = "Pun on \"Daimajin\" (Great Demon God) and \"himajin\" (idle person/slacker).", -- BTL_0084
+  [21] = "Pairs with Kochira (\"here\") as \"there,\" parodying Gojira (Godzilla).", -- BTL_0086
+  [22] = "Parody of Dragon Quest's Dragon Slime, swapping \"-mu\" for \"-nu\" (from \"inu,\" dog).", -- BTL_0088
+  [23] = "Parody of classic yokai like Hitotsume-kozou (One-Eyed Kid) and Mitsume-kozou (Three-Eyed Kid).", -- BTL_0094
+  [24] = "Combines \"geba\" (from German \"Gewalt,\" slang for radical student protest) with \"nyudo\" (a bald monk yokai).", -- BTL_0095
+  [25] = "A classic Japanese yokai that resembles a crying baby with an old man's face and turns heavy as stone when picked up.", -- BTL_0096
+  [26] = "Kaiju-style name derived from \"tako\" (octopus).", -- BTL_0100
+  [27] = "Parody of the giant turtle kaiju Gamera.", -- BTL_0101
+  [28] = "Parody of Dragon Quest's Healslime (Behoimi Slime).", -- BTL_0102
+  [29] = "Combines a traditional comedic \"hyottoko\" mask with \"No. 2\" (2-gou), echoing tokusatsu heroes like Kamen Rider No. 2.", -- BTL_0116
+  [30] = "Combines \"baka\" (idiot) with \"-maro,\" an archaic suffix associated with court nobles.", -- BTL_0120
+  [31] = "Parody combining Elvis Presley with a samurai.", -- BTL_0121
+  [32] = "A small abalone shellfish, also playing on 'bushi' (samurai/warrior).", -- BTL_0122
+  [33] = "Portmanteau of 'tako' (octopus) and Mazinger/super robot naming conventions.", -- BTL_0128
+  [34] = "Binbogami, a traditional Japanese spirit that brings poverty and misfortune.", -- BTL_0130
+  [35] = "Pun combining Beelzebub with 'baby'.", -- BTL_0150
+  [36] = "'Serakon' is 90s otaku slang short for 'sailor-fuku complex' (an obsession with schoolgirl sailor uniforms).", -- BTL_0226
+  [37] = "\"Bodycon\" (body-conscious) refers to the tight, form-fitting clubwear popular in early-1990s Japan.", -- DLG_0009
+  [38] = "Parody of Dekavita C, a popular Japanese vitamin energy drink.", -- DLG_0042
+  [39] = "Parody of Regain, a famous Japanese energy drink known for its late-80s/early-90s commercials.", -- DLG_0043
+  [40] = "\"Takabii\" is early-90s Japanese slang short for takabisha (haughty/snobby).", -- DLG_0059
+  [41] = "Pun on \"nozoki\" (peeping) and \"kii\" (key), forming \"Nozoki-key.\"", -- DLG_0133
+  [42] = "'Ikashichau' ('groovy/far out') is dated Showa-era slang, prompting the party's aside.", -- DLG_0254
+  [43] = "Parody of Hyuma Hoshi's 'Major League Training Cast' (Dai League Ball Yosei Gips) from the classic baseball manga/anime Kyojin no Hoshi (Star of the Giants).", -- DLG_0271
+  [44] = "\"Bodycon\" (body-conscious) refers to the tight-fitting clubwear popular in early-90s Japanese bubble-era discos like Juliana's Tokyo.", -- DLG_0291
+  [45] = "\"High-leg\" (hairegu) refers to the high-cut leotards or swimsuits popular in early-90s Japan.", -- DLG_0303
+  [46] = "An \"Amanojaku\" is a Japanese yokai known for being contrary; here she jokes that someone who says \"no\" to every question must be an alien from Planet Amanojaku.", -- DLG_0319
+  [47] = "Kamaitachi (sickle weasel) is a Japanese yokai that rides whirlwinds and inflicts painless, razor-sharp cuts on passersby.", -- DLG_0339
+  [48] = "In Japanese slang, 'springtime' (haru) is associated with weirdos and eccentrics coming out of the woodwork.", -- DLG_0347
+  [49] = "Nosebleeds (hanaji) are a classic anime/manga trope indicating intense sexual arousal or excitement.", -- DLG_0354
+  [50] = "Kamaitachi ('sickle weasel') is a Japanese yokai said to ride whirlwinds and inflict sharp, painless cuts, traditionally used to explain sudden vacuum-like wind gusts.", -- DLG_0404
+  [51] = "Parody of Queen frontman Freddie Mercury; the town itself is named \"Queen.\"", -- DLG_0477
+  [52] = "The Freddie 3 Brothers are a parody of Freddie Mercury, frontman of the rock band Queen (matching the nearby town of Queen).", -- DLG_0531
+  [53] = "\"Freddie Three Brothers\" (フレディ3兄弟) is a parody of Freddie Mercury, fitting the music and live-house theme of the area.", -- DLG_0577
+  [54] = "\"PV\" stands for Promotional Video, the common Japanese music industry term for a music video.", -- DLG_0592
+  [55] = "References 'otachidai' (raised dance platforms) made famous by Japanese bubble-era discos like Juliana's Tokyo.", -- DLG_0658
+  [56] = "'Apoleon' is a parody of Napoleon cognac/brandy, a famous luxury status liquor in Japan.", -- DLG_0674
+  [57] = "Parody of the famous catchphrase 'Itsumo yori ooku mawashite orimasu!' by the traditional Japanese umbrella-spinning acrobat duo Ebi-ichi Somegorou & Somemaru.", -- DLG_0697
+  [58] = "The keys (I, Ro, Ha, Ni) follow the traditional Japanese Iroha ordering, equivalent to A, B, C, D.", -- DLG_0923
+  [59] = "Murasama Blade is a play on the famed Muramasa swordsmiths.", -- DLG_1074
+  [60] = "A parody of Indiana Jones.", -- DLG_1089
+  [61] = "References \"Donna Donna,\" the folk song about a calf being led to slaughter.", -- DLG_1109
+  [62] = "A play on the Japanese children's magic incantation \"Chichin Pui Pui\" (akin to \"abracadabra\"), replacing \"Pui\" with \"Bui.\"", -- DLG_1116
+  [63] = "\"Correction\" (shuusei) is a classic nod to Mobile Suit Zeta Gundam, where officers frequently beat subordinates to \"correct\" their attitude.", -- DLG_1288
+  [64] = "Parody of 'Masamune Blade' (swapping 'ma' and 'sa').", -- DLG_1330
+  [65] = "'Sakebe' (from sakebu, 'to shout') is a pun on his cousin 'Sukebe-hakase' (sukebe, 'pervert').", -- DLG_1337
+  [66] = "Reference to Robert Woodhead, co-creator of the Wizardry RPG series, where Ninjas are feared as ruthless killing machines.", -- DLG_1377
+  [67] = "Parody of Napoleon cognac, a classic high-end brandy in Japan.", -- DLG_1427
+  [68] = "Fundoshi is a traditional Japanese men's loincloth.", -- DLG_1428
+  [69] = "Pun on 'tondemonai' (outrageous) and 'tonde kita' (flew/warped here).", -- DLG_1438
+  [70] = "Uses the Japanese slang term 'okama' (effeminate/queer man), reflecting 1990s Japanese pop-culture tropes.", -- DLG_1459
+  [71] = "Pun on Napoleon brandy/cognac and Apollo/Apollyon.", -- DLG_1482
+  [72] = "Fundoshi is a traditional Japanese loincloth.", -- DLG_1495
+  [73] = "'Yamaba' parodies Yamaha Music School, and 'High-EL' parodies Yamaha's Electone (EL) electronic organ.", -- DLG_1504
+  [74] = "'Zamasu' and 'zansu' are affected comedic verbal tics, famously associated with Iyami from Osomatsu-kun and upper-class/snobby caricatures.", -- DLG_1507
+  [75] = "\"Freddie Three Brothers\" (Furedi 3-kyoudai) is a parody of Queen's Freddie Mercury, fitting the live-house and music theme of the area.", -- DLG_1530
+  [76] = "In Japanese, Jonjon mishears 'otenami haiken' ('let's see your skill') as 'otenami haireken', prompting the woman to call her a 'sukapontan' (blockhead).", -- DLG_1614
+  [77] = "\"Gachoon!\" is a classic slapstick catchphrase by Japanese comedian Kei Tani (of the Crazy Cats) from the 1960s.", -- DLG_1658
+  [78] = "\"Shuusei\" (\"correction\") is a famous Mobile Suit Zeta Gundam reference for beating someone up to straighten them out.", -- DLG_1666
+  [79] = "In Japan, the Green Cross (Midori no Juuji) is the standard industrial safety symbol printed on construction hard hats.", -- DLG_1698
+  [80] = "Kamaitachi ('sickle weasel') is a Japanese folklore phenomenon where sudden whirlwind vacuums inflict sharp cuts. Nishikigoi are ornamental koi carp.", -- KTB_0088
+  [81] = "Kamaitachi is a Japanese folkloric and meteorological term for mysterious razor-like cuts caused by sudden wind vortices and vacuum pockets.", -- KTB_0118
+  [82] = "\"Sukebe\" means \"perverted/lecherous\" in Japanese, paired here as a gag name with Sakebe-hakase (\"sakebe\" = \"scream\").", -- KTB_0128
+  [83] = "\"Otakky\" (オタッキー) is 90s Japanese slang meaning \"otaku-like\" or \"geeky.\"", -- KTB_0161
+  [84] = "'Hinomaru' refers to the Japanese sun-disc flag, acting as a stand-in for Japan, while 'Title Corp.' is a playful pun on real-world manufacturer/game-company naming.", -- KTB_0259
+  [85] = "\"Hinomaru\" (lit. \"sun disc\") is the name of the Japanese flag, making the Hinomaru Nation a stand-in for Japan.", -- KTB_0331
+  [86] = "Reference to the \"Old Ones\" and the Antarctic geometric ruins from H.P. Lovecraft's Cthulhu Mythos (At the Mountains of Madness).", -- KTB_0397
 }
 
 
@@ -421,6 +418,8 @@ local gameplayTlTimer = 0
 local qolOpen = false
 local qolEncPct = 100
 local qolExpMult = 1
+local qolEnemy1Hp = false
+local qolInfEp = false
 local EXP_CHOICES = { 1, 2, 3, 4, 5, 10, 20 }
 local ENC_PRESETS = { 0, 30, 50, 100 }
 local prevToggleKey = false
@@ -480,6 +479,22 @@ local function healParty(includeMp)
   qolToastTimer = 120
 end
 
+local function refillPartyEpSilent()
+  for i = 0, 2 do
+    local base = 0x1028 + i * 0x40
+    local active = emu.read(base + 0x02, emu.memType.pceWorkRam) or 0
+    if active ~= 0 then
+      local maxEpLo = emu.read(base + 0x21, emu.memType.pceWorkRam) or 0
+      local maxEpHi = emu.read(base + 0x22, emu.memType.pceWorkRam) or 0
+      local maxEp = maxEpLo + maxEpHi * 256
+      if maxEp > 0 and maxEp < 10000 then
+        emu.write(base + 0x03, maxEpLo, emu.memType.pceWorkRam)
+        emu.write(base + 0x04, maxEpHi, emu.memType.pceWorkRam)
+      end
+    end
+  end
+end
+
 -- Encounter Rate Hook at $610E: CMP $30ED; BEQ $6126 (CD ED 30 F0 13)
 local function onEncounterCheck()
   if qolEncPct >= 100 then return end
@@ -519,6 +534,103 @@ local function onBattleExp()
   emu.write(0x9F6A, (scaled >> 16) & 0xFF, emu.memType.pceMemory)
 end
 
+-- Battle Init Hook at $65DE (Bank 0x0F000 mapped at $6000-$7FFF, right after enemy HP init loop)
+local function onBattleInit()
+  if not qolEnemy1Hp and not qolInfEp then return end
+  if emu.read(0x65DE, emu.memType.pceMemory) ~= 0xA9
+     or emu.read(0x65DF, emu.memType.pceMemory) ~= 0xFF
+     or emu.read(0x65E0, emu.memType.pceMemory) ~= 0x85
+     or emu.read(0x65E1, emu.memType.pceMemory) ~= 0x33
+     or emu.read(0x65E2, emu.memType.pceMemory) ~= 0xC2
+     or emu.read(0x65E3, emu.memType.pceMemory) ~= 0xB9
+     or emu.read(0x65E4, emu.memType.pceMemory) ~= 0xDA
+     or emu.read(0x65E5, emu.memType.pceMemory) ~= 0x31 then
+    return
+  end
+  if qolEnemy1Hp then
+    for i = 0, 7 do
+      local slot = emu.read(0x11DA + i, emu.memType.pceWorkRam) or 0xFF
+      if (slot & 0x80) ~= 0 then break end
+      if (slot & 0x10) == 0 then
+        local off = 0x0864 + i * 0x10
+        local hp = (emu.read(off, emu.memType.pceWorkRam) or 0)
+                 + (emu.read(off + 1, emu.memType.pceWorkRam) or 0) * 256
+        if hp > 1 then
+          emu.write(off, 1, emu.memType.pceWorkRam)
+          emu.write(off + 1, 0, emu.memType.pceWorkRam)
+        end
+      end
+    end
+  end
+  if qolInfEp then
+    refillPartyEpSilent()
+  end
+end
+
+-- Battle Load Enemy Hook at $94DF (Bank 0x09000 mapped at $8000-$9FFF, loading $2864,Y/$2865,Y -> $2911,X/$2912,X)
+local function onBattleLoadEnemy()
+  if not qolEnemy1Hp then return end
+  if emu.read(0x94DF, emu.memType.pceMemory) ~= 0xB9
+     or emu.read(0x94E0, emu.memType.pceMemory) ~= 0x64
+     or emu.read(0x94E1, emu.memType.pceMemory) ~= 0x28
+     or emu.read(0x94E2, emu.memType.pceMemory) ~= 0x9D
+     or emu.read(0x94E3, emu.memType.pceMemory) ~= 0x11
+     or emu.read(0x94E4, emu.memType.pceMemory) ~= 0x29
+     or emu.read(0x94E5, emu.memType.pceMemory) ~= 0xB9
+     or emu.read(0x94E6, emu.memType.pceMemory) ~= 0x65
+     or emu.read(0x94E7, emu.memType.pceMemory) ~= 0x28
+     or emu.read(0x94E8, emu.memType.pceMemory) ~= 0x9D
+     or emu.read(0x94E9, emu.memType.pceMemory) ~= 0x12
+     or emu.read(0x94EA, emu.memType.pceMemory) ~= 0x29 then
+    return
+  end
+  local st = emu.getState()
+  local yOff = (st and st["cpu.y"]) or 0xFF
+  if yOff <= 0x70 and (yOff & 0x0F) == 0 then
+    local off = 0x0864 + yOff
+    local hp = (emu.read(off, emu.memType.pceWorkRam) or 0)
+             + (emu.read(off + 1, emu.memType.pceWorkRam) or 0) * 256
+    if hp > 1 then
+      emu.write(off, 1, emu.memType.pceWorkRam)
+      emu.write(off + 1, 0, emu.memType.pceWorkRam)
+    end
+  end
+end
+
+-- Battle Party Writeback Hook at $964E (Bank 0x09000 mapped at $8000-$9FFF, before KO check at $9659)
+local function onBattlePartyWriteback()
+  if not qolInfEp then return end
+  if emu.read(0x964E, emu.memType.pceMemory) ~= 0xBD
+     or emu.read(0x964F, emu.memType.pceMemory) ~= 0x11
+     or emu.read(0x9650, emu.memType.pceMemory) ~= 0x29
+     or emu.read(0x9651, emu.memType.pceMemory) ~= 0x91
+     or emu.read(0x9652, emu.memType.pceMemory) ~= 0x36
+     or emu.read(0x9653, emu.memType.pceMemory) ~= 0xC8
+     or emu.read(0x9654, emu.memType.pceMemory) ~= 0xBD
+     or emu.read(0x9655, emu.memType.pceMemory) ~= 0x12
+     or emu.read(0x9656, emu.memType.pceMemory) ~= 0x29
+     or emu.read(0x9657, emu.memType.pceMemory) ~= 0x91
+     or emu.read(0x9658, emu.memType.pceMemory) ~= 0x36 then
+    return
+  end
+  local st = emu.getState()
+  local xOff = (st and st["cpu.x"]) or 0xFF
+  if xOff > 0x40 then return end
+  local ptr = (emu.read(0x0036, emu.memType.pceWorkRam) or 0)
+            + (emu.read(0x0037, emu.memType.pceWorkRam) or 0) * 256
+  if ptr ~= 0x3029 and ptr ~= 0x3069 and ptr ~= 0x30A9 then
+    return
+  end
+  local wramBase = ptr - 0x2000
+  local maxEpLo = emu.read(wramBase + 0x20, emu.memType.pceWorkRam) or 0
+  local maxEpHi = emu.read(wramBase + 0x21, emu.memType.pceWorkRam) or 0
+  local maxEp = maxEpLo + maxEpHi * 256
+  if maxEp > 0 and maxEp < 10000 then
+    emu.write(0x0911 + xOff, maxEpLo, emu.memType.pceWorkRam)
+    emu.write(0x0912 + xOff, maxEpHi, emu.memType.pceWorkRam)
+  end
+end
+
 local function pointInRect(px, py, rx, ry, rw, rh)
   return px >= rx and px <= (rx + rw) and py >= ry and py <= (ry + rh)
 end
@@ -533,6 +645,22 @@ local function drawButton(x, y, w, h, label, active, hover)
   local tx = x + math.floor((w - tw) / 2)
   local ty = y + math.floor((h - 9) / 2)
   emu.drawString(tx, ty, label, tc, 0xFF000000, 0, 1)
+end
+
+local function drawCheckbox(x, y, w, h, label, checked, hover)
+  local bg = checked and 0x20183A2A or (hover and 0x20384466 or 0x20182034)
+  local bd = checked and 0x0044CC77 or (hover and 0x007799CC or 0x60556688)
+  local tc = checked and 0x00FFFFFF or 0x00DDDDFF
+  emu.drawRectangle(x, y, w, h, bg, true, 1)
+  emu.drawRectangle(x, y, w, h, bd, false, 1)
+  local bx, by = x + 3, y + 2
+  emu.drawRectangle(bx, by, 10, 10, checked and 0x0044CC77 or 0x20101828, true, 1)
+  emu.drawRectangle(bx, by, 10, 10, checked and 0x0088FFAA or 0x808899BB, false, 1)
+  if checked then
+    emu.drawRectangle(bx + 2, by + 2, 6, 6, 0x00CCFFDD, true, 1)
+  end
+  local ty = y + math.floor((h - 9) / 2)
+  emu.drawString(x + 17, ty, label, tc, 0xFF000000, 0, 1)
 end
 
 local function updateAndDrawQol()
@@ -564,9 +692,19 @@ local function updateAndDrawQol()
   local mClick = mLeft and not prevMouseLeft
 
   -- Top-right toggle pill
-  local pillText = "F7:QoL"
+  local pillTags = {}
   if qolEncPct ~= 100 or qolExpMult ~= 1 then
-    pillText = string.format("F7:QoL %d%%/%dx", qolEncPct, qolExpMult)
+    table.insert(pillTags, string.format("%d%%/%dx", qolEncPct, qolExpMult))
+  end
+  if qolEnemy1Hp then
+    table.insert(pillTags, "1HP")
+  end
+  if qolInfEp then
+    table.insert(pillTags, "InfEP")
+  end
+  local pillText = "F7:QoL"
+  if #pillTags > 0 then
+    pillText = "F7:QoL " .. table.concat(pillTags, " ")
   end
   local pillW = measureTextPx(pillText) + 10
   local pillH = 14
@@ -588,7 +726,7 @@ local function updateAndDrawQol()
 
   -- Modal QoL Panel
   local panW = math.min(340, visW - 24)
-  local panH = 194
+  local panH = 208
   local panX = ox + math.floor((visW - panW) / 2)
   local panY = oy + math.floor((visH - panH) / 2)
   emu.drawRectangle(panX, panY, panW, panH, 0x180E1426, true, 1)
@@ -608,11 +746,11 @@ local function updateAndDrawQol()
   end
 
   local innerX = panX + 10
-  local y = panY + 24
+  local y = panY + 22
 
   -- Section 1: Encounter Rate Slider (0%..100%)
   emu.drawString(innerX, y, string.format("Encounter Rate: %d%%", qolEncPct), 0x00FFFFFF, 0xFF000000, 0, 1)
-  y = y + 13
+  y = y + 12
   local slX, slY, slW, slH = innerX, y, panW - 68, 12
   if mClick and pointInRect(mx, my, slX - 4, slY - 3, slW + 8, slH + 6) then
     draggingSlider = true
@@ -644,7 +782,7 @@ local function updateAndDrawQol()
   if mClick and mHov then qolEncPct = math.max(0, qolEncPct - 5) end
   if mClick and pHov then qolEncPct = math.min(100, qolEncPct + 5) end
 
-  y = y + 17
+  y = y + 16
   local bx = innerX
   for i = 1, #ENC_PRESETS do
     local p = ENC_PRESETS[i]
@@ -657,9 +795,9 @@ local function updateAndDrawQol()
   end
 
   -- Section 2: EXP Multiplier
-  y = y + 22
+  y = y + 19
   emu.drawString(innerX, y, string.format("EXP Multiplier: %dx", qolExpMult), 0x00FFFFFF, 0xFF000000, 0, 1)
-  y = y + 13
+  y = y + 12
   bx = innerX
   for i = 1, #EXP_CHOICES do
     local mult = EXP_CHOICES[i]
@@ -672,10 +810,10 @@ local function updateAndDrawQol()
   end
 
   -- Section 3: Money (CT)
-  y = y + 22
+  y = y + 19
   local curCT = readMoneyCT()
   emu.drawString(innerX, y, string.format("Money (CT): %d CT", curCT), 0x00FFFFFF, 0xFF000000, 0, 1)
-  y = y + 13
+  y = y + 12
   local ctBtns = {
     { lbl = "+1k",   fn = function(c) return c + 1000 end },
     { lbl = "+10k",  fn = function(c) return c + 10000 end },
@@ -696,9 +834,9 @@ local function updateAndDrawQol()
   end
 
   -- Section 4: Party Heal (EP / MP)
-  y = y + 22
+  y = y + 19
   emu.drawString(innerX, y, "Party:", 0x00FFFFFF, 0xFF000000, 0, 1)
-  y = y + 13
+  y = y + 12
   local healEpHov = pointInRect(mx, my, innerX, y, 88, 14)
   drawButton(innerX, y, 88, 14, "Heal EP", false, healEpHov)
   if mClick and healEpHov then
@@ -709,6 +847,29 @@ local function updateAndDrawQol()
   drawButton(healAllX, y, 110, 14, "Heal EP + MP", false, healAllHov)
   if mClick and healAllHov then
     healParty(true)
+  end
+
+  -- Section 5: Battle Cheats
+  y = y + 19
+  emu.drawString(innerX, y, "Battle Cheats:", 0x00FFFFFF, 0xFF000000, 0, 1)
+  y = y + 12
+  local e1HpHov = pointInRect(mx, my, innerX, y, 152, 14)
+  drawCheckbox(innerX, y, 152, 14, "Enemies 1 HP", qolEnemy1Hp, e1HpHov)
+  if mClick and e1HpHov then
+    qolEnemy1Hp = not qolEnemy1Hp
+    qolToast = "Enemies 1 HP: " .. (qolEnemy1Hp and "ON" or "OFF")
+    qolToastTimer = 120
+  end
+  local infEpX = innerX + 160
+  local infEpHov = pointInRect(mx, my, infEpX, y, 152, 14)
+  drawCheckbox(infEpX, y, 152, 14, "Permanent EP", qolInfEp, infEpHov)
+  if mClick and infEpHov then
+    qolInfEp = not qolInfEp
+    if qolInfEp then
+      refillPartyEpSilent()
+    end
+    qolToast = "Permanent EP (Battle): " .. (qolInfEp and "ON" or "OFF")
+    qolToastTimer = 120
   end
 
   if qolToast then
@@ -939,5 +1100,8 @@ if ADDR_TL_STORE and ADDR_D1_NEW then
 end
 emu.addMemoryCallback(onEncounterCheck, emu.callbackType.exec, 0x610E, 0x610E)
 emu.addMemoryCallback(onBattleExp, emu.callbackType.exec, 0x87D4, 0x87D4)
+emu.addMemoryCallback(onBattleInit, emu.callbackType.exec, 0x65DE, 0x65DE)
+emu.addMemoryCallback(onBattleLoadEnemy, emu.callbackType.exec, 0x94DF, 0x94DF)
+emu.addMemoryCallback(onBattlePartyWriteback, emu.callbackType.exec, 0x964E, 0x964E)
 emu.addEventCallback(onEndFrame, emu.eventType.endFrame)
 emu.displayMessage("Aurora Subs", "Loaded Subtitles + QoL Menu (F7)!")
